@@ -1,0 +1,10535 @@
+{
+ "beurten": 415510,
+ "gebieden": [
+  {
+   "niveau": 0,
+   "id": 1,
+   "naam": "Energietransitie",
+   "bovengebied": null
+  },
+  {
+   "niveau": 0,
+   "id": 3,
+   "naam": "Onderwijs",
+   "bovengebied": null
+  },
+  {
+   "niveau": 0,
+   "id": 4,
+   "naam": "Zorg",
+   "bovengebied": null
+  },
+  {
+   "niveau": 0,
+   "id": 5,
+   "naam": "Landbouw",
+   "bovengebied": null
+  },
+  {
+   "niveau": 0,
+   "id": 6,
+   "naam": "Justitie",
+   "bovengebied": null
+  },
+  {
+   "niveau": 0,
+   "id": 7,
+   "naam": "Defensie",
+   "bovengebied": null
+  },
+  {
+   "niveau": 0,
+   "id": 8,
+   "naam": "Belasting",
+   "bovengebied": null
+  },
+  {
+   "niveau": 0,
+   "id": 9,
+   "naam": "Migratie",
+   "bovengebied": null
+  },
+  {
+   "niveau": 0,
+   "id": 11,
+   "naam": "Volkshuisvesting",
+   "bovengebied": null
+  },
+  {
+   "niveau": 0,
+   "id": 12,
+   "naam": "Militaire missies",
+   "bovengebied": null
+  },
+  {
+   "niveau": 0,
+   "id": 14,
+   "naam": "Corona",
+   "bovengebied": null
+  },
+  {
+   "niveau": 0,
+   "id": 15,
+   "naam": "Digitalisering",
+   "bovengebied": null
+  },
+  {
+   "niveau": 0,
+   "id": 17,
+   "naam": "Israël",
+   "bovengebied": null
+  },
+  {
+   "niveau": 0,
+   "id": 18,
+   "naam": "Luchtvaart",
+   "bovengebied": null
+  },
+  {
+   "niveau": 0,
+   "id": 19,
+   "naam": "Extremisme",
+   "bovengebied": null
+  },
+  {
+   "niveau": 0,
+   "id": 21,
+   "naam": "Groningen",
+   "bovengebied": null
+  },
+  {
+   "niveau": 0,
+   "id": 23,
+   "naam": "Chemische veiligheid",
+   "bovengebied": null
+  },
+  {
+   "niveau": 0,
+   "id": 24,
+   "naam": "Ontkenning",
+   "bovengebied": null
+  },
+  {
+   "niveau": 0,
+   "id": 25,
+   "naam": "Jeugdzorg",
+   "bovengebied": null
+  },
+  {
+   "niveau": 0,
+   "id": 26,
+   "naam": "Koninkrijksrelaties",
+   "bovengebied": null
+  },
+  {
+   "niveau": 0,
+   "id": 27,
+   "naam": "Overheidsinformatie",
+   "bovengebied": null
+  },
+  {
+   "niveau": 0,
+   "id": 28,
+   "naam": "Erkent de minister",
+   "bovengebied": null
+  },
+  {
+   "niveau": 0,
+   "id": 30,
+   "naam": "Spoor",
+   "bovengebied": null
+  },
+  {
+   "niveau": 0,
+   "id": 31,
+   "naam": "Gemeentelijke financiën",
+   "bovengebied": null
+  },
+  {
+   "niveau": 0,
+   "id": 32,
+   "naam": "Stikstof",
+   "bovengebied": null
+  },
+  {
+   "niveau": 1,
+   "id": 7,
+   "naam": "Financiële beschouwingen",
+   "bovengebied": [
+    0,
+    8
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 10,
+   "naam": "Capaciteit",
+   "bovengebied": [
+    0,
+    6
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 11,
+   "naam": "Oekraïne-steun",
+   "bovengebied": [
+    0,
+    7
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 31,
+   "naam": "Stoffenbeheersing",
+   "bovengebied": [
+    0,
+    23
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 32,
+   "naam": "Handel",
+   "bovengebied": [
+    0,
+    7
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 33,
+   "naam": "Sport",
+   "bovengebied": [
+    0,
+    null
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 34,
+   "naam": "Toeslagenschandaal",
+   "bovengebied": [
+    0,
+    6
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 35,
+   "naam": "Vaccinatie",
+   "bovengebied": [
+    0,
+    null
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 37,
+   "naam": "Capaciteitsdoelstellingen",
+   "bovengebied": [
+    0,
+    7
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 38,
+   "naam": "Archiefinspectie",
+   "bovengebied": [
+    0,
+    27
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 39,
+   "naam": "Strafrecht",
+   "bovengebied": [
+    0,
+    6
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 40,
+   "naam": "Straf",
+   "bovengebied": [
+    0,
+    6
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 42,
+   "naam": "Ministeriële verantwoordelijkheid",
+   "bovengebied": [
+    0,
+    null
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 43,
+   "naam": "Procedeervorm",
+   "bovengebied": [
+    0,
+    null
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 46,
+   "naam": "Wapenexport",
+   "bovengebied": [
+    0,
+    12
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 48,
+   "naam": "NVWA",
+   "bovengebied": [
+    0,
+    5
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 49,
+   "naam": "MBO-studentenpositie",
+   "bovengebied": [
+    0,
+    3
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 50,
+   "naam": "Kamerinformatie",
+   "bovengebied": [
+    0,
+    null
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 51,
+   "naam": "Publieke omroep",
+   "bovengebied": [
+    0,
+    null
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 52,
+   "naam": "Verkeersveiligheid",
+   "bovengebied": [
+    0,
+    null
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 53,
+   "naam": "VVD",
+   "bovengebied": [
+    0,
+    null
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 54,
+   "naam": "Begrotingssluiting",
+   "bovengebied": [
+    0,
+    8
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 55,
+   "naam": "Discriminatie",
+   "bovengebied": [
+    0,
+    null
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 56,
+   "naam": "Participatieve democratie",
+   "bovengebied": [
+    0,
+    null
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 57,
+   "naam": "Woord aan",
+   "bovengebied": [
+    0,
+    null
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 58,
+   "naam": "Militairen",
+   "bovengebied": [
+    0,
+    7
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 60,
+   "naam": "Autobelastingen",
+   "bovengebied": [
+    0,
+    1
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 61,
+   "naam": "Financiële integriteit",
+   "bovengebied": [
+    0,
+    null
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 62,
+   "naam": "Gewasbescherming",
+   "bovengebied": [
+    0,
+    23
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 63,
+   "naam": "Staatssecretaris",
+   "bovengebied": [
+    0,
+    27
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 64,
+   "naam": "Parlementaire procedure",
+   "bovengebied": [
+    0,
+    null
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 65,
+   "naam": "Tata",
+   "bovengebied": [
+    0,
+    null
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 66,
+   "naam": "Contractering",
+   "bovengebied": [
+    0,
+    4
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 67,
+   "naam": "Abortuszorg",
+   "bovengebied": [
+    0,
+    null
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 68,
+   "naam": "Cultuur",
+   "bovengebied": [
+    0,
+    null
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 69,
+   "naam": "Begrotingsbeleid",
+   "bovengebied": [
+    0,
+    null
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 70,
+   "naam": "Geneesmiddelen",
+   "bovengebied": [
+    0,
+    null
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 71,
+   "naam": "Acute zorg",
+   "bovengebied": [
+    0,
+    4
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 72,
+   "naam": "Beleidsvoorbereiding",
+   "bovengebied": [
+    0,
+    null
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 73,
+   "naam": "Drugs",
+   "bovengebied": [
+    0,
+    null
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 74,
+   "naam": "Visserij",
+   "bovengebied": [
+    0,
+    null
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 75,
+   "naam": "Circulaire economie",
+   "bovengebied": [
+    0,
+    1
+   ]
+  },
+  {
+   "niveau": 1,
+   "id": 76,
+   "naam": "Waterkwaliteit",
+   "bovengebied": [
+    0,
+    5
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 21,
+   "naam": "Islam",
+   "bovengebied": [
+    1,
+    19
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 25,
+   "naam": "Jeugdhulpstelsel",
+   "bovengebied": [
+    1,
+    24
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 32,
+   "naam": "Caribisch gebied",
+   "bovengebied": [
+    1,
+    25
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 36,
+   "naam": "Pfas",
+   "bovengebied": [
+    1,
+    31
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 38,
+   "naam": "Sportwet",
+   "bovengebied": [
+    1,
+    33
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 43,
+   "naam": "Capaciteitsopbouw",
+   "bovengebied": [
+    1,
+    37
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 72,
+   "naam": "Toezichtscapaciteit",
+   "bovengebied": [
+    1,
+    48
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 73,
+   "naam": "Correctief referendum",
+   "bovengebied": [
+    1,
+    56
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 74,
+   "naam": "Warmtewet",
+   "bovengebied": [
+    1,
+    1
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 75,
+   "naam": "Rechtsbijstand",
+   "bovengebied": [
+    1,
+    10
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 76,
+   "naam": "Digitale zaken",
+   "bovengebied": [
+    1,
+    14
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 77,
+   "naam": "Instroombeperking",
+   "bovengebied": [
+    1,
+    6
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 78,
+   "naam": "Zoönosen",
+   "bovengebied": [
+    1,
+    25
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 81,
+   "naam": "NCTV-wetgeving",
+   "bovengebied": [
+    1,
+    19
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 82,
+   "naam": "Woningbouw",
+   "bovengebied": [
+    1,
+    9
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 83,
+   "naam": "Wetgeving",
+   "bovengebied": [
+    1,
+    null
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 84,
+   "naam": "Box 3",
+   "bovengebied": [
+    1,
+    7
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 85,
+   "naam": "Vuurwerk",
+   "bovengebied": [
+    1,
+    null
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 86,
+   "naam": "Kernenergie",
+   "bovengebied": [
+    1,
+    1
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 87,
+   "naam": "Mestafzet",
+   "bovengebied": [
+    1,
+    5
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 88,
+   "naam": "Middeninkomens",
+   "bovengebied": [
+    1,
+    7
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 89,
+   "naam": "Kolenproductiebeperking",
+   "bovengebied": [
+    1,
+    1
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 92,
+   "naam": "Dublinregeling",
+   "bovengebied": [
+    1,
+    6
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 93,
+   "naam": "Spoedeisende hulp sluiting",
+   "bovengebied": [
+    1,
+    71
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 94,
+   "naam": "Sahel-stabiliteit",
+   "bovengebied": [
+    1,
+    15
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 95,
+   "naam": "CO2-heffing",
+   "bovengebied": [
+    1,
+    1
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 96,
+   "naam": "Vluchtelingenopvang",
+   "bovengebied": [
+    1,
+    null
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 98,
+   "naam": "Kinderopvangtoeslag",
+   "bovengebied": [
+    1,
+    24
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 100,
+   "naam": "Vergadergang",
+   "bovengebied": [
+    1,
+    null
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 102,
+   "naam": "Inlichtingenbevoegdheden",
+   "bovengebied": [
+    1,
+    19
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 103,
+   "naam": "Von Martels",
+   "bovengebied": [
+    1,
+    31
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 104,
+   "naam": "Defensiefinanciering",
+   "bovengebied": [
+    1,
+    37
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 105,
+   "naam": "Gasopslag",
+   "bovengebied": [
+    1,
+    1
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 106,
+   "naam": "Luchtkwaliteit",
+   "bovengebied": [
+    1,
+    5
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 108,
+   "naam": "Rijvaardigheidsbewijs",
+   "bovengebied": [
+    1,
+    null
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 109,
+   "naam": "Interrupties",
+   "bovengebied": [
+    1,
+    null
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 110,
+   "naam": "Openbare orde",
+   "bovengebied": [
+    1,
+    null
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 112,
+   "naam": "Toezicht",
+   "bovengebied": [
+    1,
+    4
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 114,
+   "naam": "Tolkenevacuatie",
+   "bovengebied": [
+    1,
+    15
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 115,
+   "naam": "Kansspelregulatie",
+   "bovengebied": [
+    1,
+    33
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 117,
+   "naam": "Eigen risico",
+   "bovengebied": [
+    1,
+    4
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 118,
+   "naam": "PAS-melders",
+   "bovengebied": [
+    1,
+    5
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 119,
+   "naam": "Blokje",
+   "bovengebied": [
+    1,
+    null
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 120,
+   "naam": "Vliegbelasting",
+   "bovengebied": [
+    1,
+    18
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 123,
+   "naam": "Terugkeer Syrië",
+   "bovengebied": [
+    1,
+    15
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 124,
+   "naam": "Verkiezingsproces",
+   "bovengebied": [
+    1,
+    null
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 125,
+   "naam": "VAO",
+   "bovengebied": [
+    1,
+    null
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 126,
+   "naam": "Luchtruimherindeling",
+   "bovengebied": [
+    1,
+    18
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 128,
+   "naam": "Binnenhof",
+   "bovengebied": [
+    1,
+    null
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 129,
+   "naam": "Burgerdoden",
+   "bovengebied": [
+    1,
+    15
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 130,
+   "naam": "Wolven",
+   "bovengebied": [
+    1,
+    null
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 131,
+   "naam": "Huisdieren",
+   "bovengebied": [
+    1,
+    48
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 132,
+   "naam": "Staatsdeelnemingen",
+   "bovengebied": [
+    1,
+    18
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 133,
+   "naam": "Groningenschade",
+   "bovengebied": [
+    1,
+    21
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 135,
+   "naam": "Arbeidsrechtelijke status",
+   "bovengebied": [
+    1,
+    39
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 137,
+   "naam": "Steun aan Oekraïne",
+   "bovengebied": [
+    1,
+    11
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 138,
+   "naam": "Kamerdiscipline",
+   "bovengebied": [
+    1,
+    8
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 139,
+   "naam": "Ministeriële reacties",
+   "bovengebied": [
+    1,
+    26
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 140,
+   "naam": "Griekse eilanden",
+   "bovengebied": [
+    1,
+    6
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 141,
+   "naam": "Arbeidsmigratie",
+   "bovengebied": [
+    1,
+    6
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 143,
+   "naam": "Toezicht",
+   "bovengebied": [
+    1,
+    3
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 144,
+   "naam": "Gemeentelijke implementatie",
+   "bovengebied": [
+    1,
+    null
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 145,
+   "naam": "Afronden",
+   "bovengebied": [
+    1,
+    null
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 146,
+   "naam": "Ambtsgenoot genoemd",
+   "bovengebied": [
+    1,
+    null
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 147,
+   "naam": "Liquiditeitssteun",
+   "bovengebied": [
+    1,
+    25
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 148,
+   "naam": "Collega's noemen",
+   "bovengebied": [
+    1,
+    null
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 149,
+   "naam": "Teststrategie",
+   "bovengebied": [
+    1,
+    13
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 150,
+   "naam": "Veehouderij",
+   "bovengebied": [
+    1,
+    5
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 151,
+   "naam": "Studierente",
+   "bovengebied": [
+    1,
+    3
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 153,
+   "naam": "Grootmachten",
+   "bovengebied": [
+    1,
+    32
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 154,
+   "naam": "Toegankelijkheid",
+   "bovengebied": [
+    1,
+    71
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 155,
+   "naam": "Kamerwerk",
+   "bovengebied": [
+    1,
+    null
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 156,
+   "naam": "ERTMS",
+   "bovengebied": [
+    1,
+    28
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 157,
+   "naam": "Algoritmeregulering",
+   "bovengebied": [
+    1,
+    14
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 159,
+   "naam": "Cyberbeveiliging",
+   "bovengebied": [
+    1,
+    14
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 160,
+   "naam": "Toezicht en handhaving",
+   "bovengebied": [
+    1,
+    null
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 161,
+   "naam": "Kamerwerk",
+   "bovengebied": [
+    1,
+    null
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 162,
+   "naam": "Mensenhandel",
+   "bovengebied": [
+    1,
+    null
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 163,
+   "naam": "Patiëntgegevens",
+   "bovengebied": [
+    1,
+    4
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 164,
+   "naam": "Budgetruimte",
+   "bovengebied": [
+    1,
+    69
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 167,
+   "naam": "Antisemitismebestrijding",
+   "bovengebied": [
+    1,
+    19
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 168,
+   "naam": "Regelgeving",
+   "bovengebied": [
+    1,
+    null
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 170,
+   "naam": "Internationale studenten",
+   "bovengebied": [
+    1,
+    3
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 171,
+   "naam": "Turkse Nederlanders",
+   "bovengebied": [
+    1,
+    15
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 172,
+   "naam": "Partijfinanciering",
+   "bovengebied": [
+    1,
+    56
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 175,
+   "naam": "Debatregeling",
+   "bovengebied": [
+    1,
+    64
+   ]
+  },
+  {
+   "niveau": 2,
+   "id": 176,
+   "naam": "Reizigerscontroles",
+   "bovengebied": [
+    1,
+    13
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 13,
+   "naam": "Gaza",
+   "bovengebied": [
+    2,
+    14
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 17,
+   "naam": "Persoonsgegevens",
+   "bovengebied": [
+    2,
+    16
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 48,
+   "naam": "Racisme",
+   "bovengebied": [
+    2,
+    51
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 52,
+   "naam": "Maatwerkafspraken",
+   "bovengebied": [
+    2,
+    61
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 60,
+   "naam": "Ministeriële uitstel",
+   "bovengebied": [
+    2,
+    40
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 68,
+   "naam": "Beraadtermijn",
+   "bovengebied": [
+    2,
+    63
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 73,
+   "naam": "Preventie",
+   "bovengebied": [
+    2,
+    67
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 75,
+   "naam": "Warmtenet",
+   "bovengebied": [
+    2,
+    74
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 78,
+   "naam": "Elektrischrijden",
+   "bovengebied": [
+    2,
+    55
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 82,
+   "naam": "Contant geld",
+   "bovengebied": [
+    2,
+    56
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 98,
+   "naam": "Stelselwijziging",
+   "bovengebied": [
+    2,
+    98
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 102,
+   "naam": "Wetgevingspraktijk",
+   "bovengebied": [
+    2,
+    83
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 105,
+   "naam": "Antwoorden",
+   "bovengebied": [
+    2,
+    60
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 112,
+   "naam": "Begrotingsruimte",
+   "bovengebied": [
+    2,
+    90
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 127,
+   "naam": "Mali",
+   "bovengebied": [
+    2,
+    94
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 135,
+   "naam": "Tolkenregeling",
+   "bovengebied": [
+    2,
+    114
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 166,
+   "naam": "Dierproeven",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 169,
+   "naam": "Persoonsgebonden budget",
+   "bovengebied": [
+    2,
+    112
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 170,
+   "naam": "Bekostiging",
+   "bovengebied": [
+    2,
+    3
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 171,
+   "naam": "Jeugddetentie",
+   "bovengebied": [
+    2,
+    10
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 172,
+   "naam": "Geborgde zetels",
+   "bovengebied": [
+    2,
+    2
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 173,
+   "naam": "Desinformatie",
+   "bovengebied": [
+    2,
+    16
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 174,
+   "naam": "Energiebesparing",
+   "bovengebied": [
+    2,
+    2
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 175,
+   "naam": "Verhoudingen",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 177,
+   "naam": "Biomassadebat",
+   "bovengebied": [
+    2,
+    2
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 178,
+   "naam": "5G-frequentieallocatie",
+   "bovengebied": [
+    2,
+    16
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 179,
+   "naam": "Vergoeding",
+   "bovengebied": [
+    2,
+    4
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 180,
+   "naam": "Woord aan D66",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 181,
+   "naam": "Uitvoeringsachterstand",
+   "bovengebied": [
+    2,
+    40
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 182,
+   "naam": "Jeugdhulpverlening",
+   "bovengebied": [
+    2,
+    25
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 184,
+   "naam": "Mevrouw, heer",
+   "bovengebied": [
+    2,
+    6
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 185,
+   "naam": "Interrupties",
+   "bovengebied": [
+    2,
+    6
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 186,
+   "naam": "UNRWA-financiering",
+   "bovengebied": [
+    2,
+    14
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 187,
+   "naam": "Fatbikes",
+   "bovengebied": [
+    2,
+    47
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 188,
+   "naam": "Interlocutie",
+   "bovengebied": [
+    2,
+    17
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 189,
+   "naam": "Informatie van het kabinet",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 190,
+   "naam": "Amendement stuk nr",
+   "bovengebied": [
+    2,
+    146
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 191,
+   "naam": "NAVO-norm",
+   "bovengebied": [
+    2,
+    11
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 192,
+   "naam": "Iccapaciteit",
+   "bovengebied": [
+    2,
+    13
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 193,
+   "naam": "Mevrouw Yeşilgöz",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 195,
+   "naam": "Strategische autonomie",
+   "bovengebied": [
+    2,
+    153
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 196,
+   "naam": "Spreekbeurten",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 197,
+   "naam": "Eiwittransitie",
+   "bovengebied": [
+    2,
+    150
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 198,
+   "naam": "Woord aan BBB",
+   "bovengebied": [
+    2,
+    148
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 199,
+   "naam": "ProRail-zbo",
+   "bovengebied": [
+    2,
+    156
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 200,
+   "naam": "Avondklok",
+   "bovengebied": [
+    2,
+    13
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 201,
+   "naam": "Terugverwijzing",
+   "bovengebied": [
+    2,
+    41
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 203,
+   "naam": "Koninkrijksfinanciën",
+   "bovengebied": [
+    2,
+    147
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 204,
+   "naam": "Asbestsanering",
+   "bovengebied": [
+    2,
+    36
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 205,
+   "naam": "Rijbewijsverlenging",
+   "bovengebied": [
+    2,
+    108
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 206,
+   "naam": "Interactie",
+   "bovengebied": [
+    2,
+    60
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 208,
+   "naam": "Interlandelijke adoptie",
+   "bovengebied": [
+    2,
+    67
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 209,
+   "naam": "GLB",
+   "bovengebied": [
+    2,
+    5
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 211,
+   "naam": "Onderhandelingsstrategie",
+   "bovengebied": [
+    2,
+    56
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 212,
+   "naam": "Universiteitsbesturen",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 215,
+   "naam": "Strafrechtelijke bescherming",
+   "bovengebied": [
+    2,
+    16
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 216,
+   "naam": "Nationaliteitsintrekking",
+   "bovengebied": [
+    2,
+    8
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 217,
+   "naam": "Uitvoering",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 218,
+   "naam": "Begroting",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 219,
+   "naam": "Vrachtwagenheffing",
+   "bovengebied": [
+    2,
+    55
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 220,
+   "naam": "Fiscaal vestigingsklimaat",
+   "bovengebied": [
+    2,
+    7
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 221,
+   "naam": "Nertsenhouderij",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 222,
+   "naam": "Politiecapaciteit",
+   "bovengebied": [
+    2,
+    10
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 223,
+   "naam": "Mobiliteitscapaciteit",
+   "bovengebied": [
+    2,
+    55
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 224,
+   "naam": "Levensbeëindiging",
+   "bovengebied": [
+    2,
+    63
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 225,
+   "naam": "# Interrupties",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 226,
+   "naam": "Voorrang statushouders",
+   "bovengebied": [
+    2,
+    9
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 228,
+   "naam": "Begroting",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 229,
+   "naam": "CDA fractie",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 230,
+   "naam": "Personeel",
+   "bovengebied": [
+    2,
+    4
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 231,
+   "naam": "Postmarkt",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 232,
+   "naam": "Windturbine",
+   "bovengebied": [
+    2,
+    2
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 233,
+   "naam": "Kortgestraften",
+   "bovengebied": [
+    2,
+    37
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 234,
+   "naam": "Blokjes",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 235,
+   "naam": "Ruimtelijke ordening",
+   "bovengebied": [
+    2,
+    9
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 236,
+   "naam": "Inhaalslag",
+   "bovengebied": [
+    2,
+    2
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 237,
+   "naam": "Diversiteit",
+   "bovengebied": [
+    2,
+    53
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 238,
+   "naam": "Eerstelijnszorg",
+   "bovengebied": [
+    2,
+    154
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 239,
+   "naam": "Afromingspercentage",
+   "bovengebied": [
+    2,
+    5
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 240,
+   "naam": "Autocratische crisis",
+   "bovengebied": [
+    2,
+    94
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 242,
+   "naam": "Slavernijverleden",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 244,
+   "naam": "Middellandse Zee",
+   "bovengebied": [
+    2,
+    8
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 245,
+   "naam": "Budgetkeuzes",
+   "bovengebied": [
+    2,
+    164
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 248,
+   "naam": "Zorgfraudebestrijding",
+   "bovengebied": [
+    2,
+    112
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 249,
+   "naam": "Toezeggingen",
+   "bovengebied": [
+    2,
+    66
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 250,
+   "naam": "Dakloosheid",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 251,
+   "naam": "Defensiefinanciering",
+   "bovengebied": [
+    2,
+    11
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 254,
+   "naam": "Identiteitsverklaringen",
+   "bovengebied": [
+    2,
+    3
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 255,
+   "naam": "Toetreding Albanië",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 256,
+   "naam": "MH17",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 257,
+   "naam": "Openbaarheid",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 258,
+   "naam": "Terugkoppelen",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 259,
+   "naam": "Voorjaarsnota",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 261,
+   "naam": "Klokkenluiderbescherming",
+   "bovengebied": [
+    2,
+    30
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 263,
+   "naam": "Embryowet",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 265,
+   "naam": "Wetgeving",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 266,
+   "naam": "Raad van State",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 268,
+   "naam": "Parlementaire controle",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 269,
+   "naam": "Uithuisplaatsing",
+   "bovengebied": [
+    2,
+    25
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 270,
+   "naam": "Interdepartementale samenwerking",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 271,
+   "naam": "SDE-financiering",
+   "bovengebied": [
+    2,
+    2
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 272,
+   "naam": "Functie elders",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 275,
+   "naam": "Voorwaardelijke toezeggingen",
+   "bovengebied": [
+    2,
+    40
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 276,
+   "naam": "Termijnplanning",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 278,
+   "naam": "Regeerakkoord",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 280,
+   "naam": "ECB",
+   "bovengebied": [
+    2,
+    23
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 281,
+   "naam": "Arbeidsveiligheid",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 282,
+   "naam": "Zomer",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 283,
+   "naam": "Drukverhoging",
+   "bovengebied": [
+    2,
+    14
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 284,
+   "naam": "Voorwaardelijke invrijheidsstelling",
+   "bovengebied": [
+    2,
+    37
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 286,
+   "naam": "Herverdeling",
+   "bovengebied": [
+    2,
+    7
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 287,
+   "naam": "Overheidsfunctioneren",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 290,
+   "naam": "Spoorinfrastructuur",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 291,
+   "naam": "Slachtofferrechten",
+   "bovengebied": [
+    2,
+    48
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 292,
+   "naam": "Vliegbewegingenlimiet",
+   "bovengebied": [
+    2,
+    19
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 293,
+   "naam": "Mondkapjesdeal",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 295,
+   "naam": "Statiegeld",
+   "bovengebied": [
+    2,
+    69
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 296,
+   "naam": "Curriculumherziening",
+   "bovengebied": [
+    2,
+    3
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 297,
+   "naam": "Hoenderloo",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 298,
+   "naam": "Media",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 299,
+   "naam": "Regeringsbeleid",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 300,
+   "naam": "Uitvoering",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 301,
+   "naam": "Ik heb # moties.",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 302,
+   "naam": "Heer Paternotte",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 303,
+   "naam": "Rijopleidingskwaliteit",
+   "bovengebied": [
+    2,
+    108
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 304,
+   "naam": "Wetswijziging",
+   "bovengebied": [
+    2,
+    83
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 305,
+   "naam": "Toeslagenaffaire",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 306,
+   "naam": "Gemeentefonds",
+   "bovengebied": [
+    2,
+    26
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 308,
+   "naam": "BES-eilanden",
+   "bovengebied": [
+    2,
+    32
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 309,
+   "naam": "Vervolging",
+   "bovengebied": [
+    2,
+    10
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 310,
+   "naam": "Toeslagen",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 311,
+   "naam": "Libische kustwacht",
+   "bovengebied": [
+    2,
+    8
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 312,
+   "naam": "Lastenverdeling",
+   "bovengebied": [
+    2,
+    7
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 314,
+   "naam": "Vraagbeheer",
+   "bovengebied": [
+    2,
+    17
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 315,
+   "naam": "WHO",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 316,
+   "naam": "Kinderopvangtoeslagherstel",
+   "bovengebied": [
+    2,
+    30
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 317,
+   "naam": "Hypotheekrenteaftrek",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 319,
+   "naam": "Laatste motie",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 321,
+   "naam": "Witwasbestrijding",
+   "bovengebied": [
+    2,
+    56
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 322,
+   "naam": "Boeteverhoging",
+   "bovengebied": [
+    2,
+    48
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 323,
+   "naam": "Integraal Zorgakkoord",
+   "bovengebied": [
+    2,
+    154
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 324,
+   "naam": "Opvolgen",
+   "bovengebied": [
+    2,
+    60
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 325,
+   "naam": "STAP-budget",
+   "bovengebied": [
+    2,
+    3
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 326,
+   "naam": "Wetgeving",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 327,
+   "naam": "Woord aan ChristenUnie",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 328,
+   "naam": "Deltaprogramma",
+   "bovengebied": [
+    2,
+    71
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 329,
+   "naam": "Verweersel",
+   "bovengebied": [
+    2,
+    18
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 330,
+   "naam": "Kabinetspolitiek",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 331,
+   "naam": "Aardgasvrij",
+   "bovengebied": [
+    2,
+    74
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 332,
+   "naam": "Kinderpardon",
+   "bovengebied": [
+    2,
+    8
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 335,
+   "naam": "Kabinetsvorming",
+   "bovengebied": [
+    2,
+    164
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 336,
+   "naam": "Brandstofbelasting",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 337,
+   "naam": "Btw-verhoging",
+   "bovengebied": [
+    2,
+    7
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 338,
+   "naam": "Huurprijsregulatie",
+   "bovengebied": [
+    2,
+    9
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 339,
+   "naam": "Zorginkoop",
+   "bovengebied": [
+    2,
+    4
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 340,
+   "naam": "Bestuurskracht",
+   "bovengebied": [
+    2,
+    3
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 341,
+   "naam": "Kabinetsvorming",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 342,
+   "naam": "Wel één motie",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 344,
+   "naam": "Ongelijkheid",
+   "bovengebied": [
+    2,
+    51
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 345,
+   "naam": "Sint-Maarten",
+   "bovengebied": [
+    2,
+    147
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 347,
+   "naam": "Zedenrecherche",
+   "bovengebied": [
+    2,
+    10
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 350,
+   "naam": "Personeelstekort",
+   "bovengebied": [
+    2,
+    4
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 351,
+   "naam": "Verantwoording",
+   "bovengebied": [
+    2,
+    7
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 352,
+   "naam": "Salderingsregeling",
+   "bovengebied": [
+    2,
+    2
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 354,
+   "naam": "Kabinetswetgeving",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 355,
+   "naam": "GenX-lozingen",
+   "bovengebied": [
+    2,
+    36
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 357,
+   "naam": "Lid Kostić",
+   "bovengebied": [
+    2,
+    148
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 359,
+   "naam": "Enkelband",
+   "bovengebied": [
+    2,
+    10
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 361,
+   "naam": "Wetenschap",
+   "bovengebied": [
+    2,
+    3
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 362,
+   "naam": "Toelatingskader",
+   "bovengebied": [
+    2,
+    108
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 363,
+   "naam": "Tijdspad",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 365,
+   "naam": "Volgend jaar",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 366,
+   "naam": "Belastingmaatregelen",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 367,
+   "naam": "Bestuurlijke uitvoering",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 368,
+   "naam": "Pulsvisserij",
+   "bovengebied": [
+    2,
+    68
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 369,
+   "naam": "Tennet",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 370,
+   "naam": "Heer Grinwis",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 371,
+   "naam": "Veestapelreductie",
+   "bovengebied": [
+    2,
+    150
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 372,
+   "naam": "ISDS",
+   "bovengebied": [
+    2,
+    34
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 373,
+   "naam": "Regeldruk",
+   "bovengebied": [
+    2,
+    7
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 374,
+   "naam": "Stikstofaanpak",
+   "bovengebied": [
+    2,
+    27
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 375,
+   "naam": "Onderlinge afstemming",
+   "bovengebied": [
+    2,
+    17
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 376,
+   "naam": "Afsluiting",
+   "bovengebied": [
+    2,
+    79
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 377,
+   "naam": "Ondermijning",
+   "bovengebied": [
+    2,
+    10
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 378,
+   "naam": "Kamer later informeren",
+   "bovengebied": [
+    2,
+    66
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 380,
+   "naam": "Toegangsbewijzen",
+   "bovengebied": [
+    2,
+    13
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 381,
+   "naam": "Investeringssubsidie",
+   "bovengebied": [
+    2,
+    7
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 382,
+   "naam": "Opvangcapaciteit",
+   "bovengebied": [
+    2,
+    8
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 383,
+   "naam": "Voorzitter. Ik heb twee moties",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 384,
+   "naam": "Zorgbegroting",
+   "bovengebied": [
+    2,
+    4
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 390,
+   "naam": "Spreidingswet",
+   "bovengebied": [
+    2,
+    8
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 391,
+   "naam": "Betaalbaarheid",
+   "bovengebied": [
+    2,
+    29
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 392,
+   "naam": "JA21 en NSC",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 393,
+   "naam": "Jeugdzorgfinanciering",
+   "bovengebied": [
+    2,
+    25
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 394,
+   "naam": "Benieuwd",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 395,
+   "naam": "Palmolie",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 396,
+   "naam": "Horeca",
+   "bovengebied": [
+    2,
+    13
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 398,
+   "naam": "Baudet",
+   "bovengebied": [
+    2,
+    146
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 399,
+   "naam": "Interfractieel overleg",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 401,
+   "naam": "Collega's bevragen",
+   "bovengebied": [
+    2,
+    17
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 402,
+   "naam": "Onderhandelingen",
+   "bovengebied": [
+    2,
+    90
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 403,
+   "naam": "Zorgbemiddeling",
+   "bovengebied": [
+    2,
+    62
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 406,
+   "naam": "Woningbouwopgave",
+   "bovengebied": [
+    2,
+    82
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 407,
+   "naam": "Maatschappelijk Verantwoord Ondernemen",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 408,
+   "naam": "Weigering",
+   "bovengebied": [
+    2,
+    18
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 410,
+   "naam": "Dierwaardige veehouderij",
+   "bovengebied": [
+    2,
+    5
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 411,
+   "naam": "Cliëntenmedezeggenschap",
+   "bovengebied": [
+    2,
+    4
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 412,
+   "naam": "Staalslakken",
+   "bovengebied": [
+    2,
+    61
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 413,
+   "naam": "Tolken",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 415,
+   "naam": "ERTMS-uitrol",
+   "bovengebied": [
+    2,
+    156
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 416,
+   "naam": "Ontraden",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 417,
+   "naam": "Strafmaxima",
+   "bovengebied": [
+    2,
+    37
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 418,
+   "naam": "Strafbeschikking",
+   "bovengebied": [
+    2,
+    48
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 419,
+   "naam": "Vooruitblik",
+   "bovengebied": [
+    2,
+    40
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 420,
+   "naam": "Sociale zekerheid",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 421,
+   "naam": "Interactieve dynamiek",
+   "bovengebied": [
+    2,
+    18
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 424,
+   "naam": "Digitale grondrechten",
+   "bovengebied": [
+    2,
+    16
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 427,
+   "naam": "Transitiefonds",
+   "bovengebied": [
+    2,
+    5
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 428,
+   "naam": "Ontwikkelingshulp",
+   "bovengebied": [
+    2,
+    34
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 429,
+   "naam": "Handelsconflict",
+   "bovengebied": [
+    2,
+    153
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 431,
+   "naam": "Lerarentekort",
+   "bovengebied": [
+    2,
+    3
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 432,
+   "naam": "Sociale huurwoningen",
+   "bovengebied": [
+    2,
+    9
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 433,
+   "naam": "WTO-hervorming",
+   "bovengebied": [
+    2,
+    34
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 434,
+   "naam": "Krijgsmacht",
+   "bovengebied": [
+    2,
+    53
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 438,
+   "naam": "Schoolsluiting",
+   "bovengebied": [
+    2,
+    13
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 439,
+   "naam": "Stagevergoedingen",
+   "bovengebied": [
+    2,
+    3
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 440,
+   "naam": "Uitponding",
+   "bovengebied": [
+    2,
+    9
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 441,
+   "naam": "Mobiliteitsfinanciering",
+   "bovengebied": [
+    2,
+    2
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 442,
+   "naam": "Vastgoed",
+   "bovengebied": [
+    2,
+    104
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 444,
+   "naam": "Nucleaire veiligheid",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 445,
+   "naam": "Watertaxi",
+   "bovengebied": [
+    2,
+    106
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 446,
+   "naam": "Rituele slachting",
+   "bovengebied": [
+    2,
+    5
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 447,
+   "naam": "Taximarktconcurrentie",
+   "bovengebied": [
+    2,
+    56
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 448,
+   "naam": "Uithuisplaatsingen",
+   "bovengebied": [
+    2,
+    25
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 450,
+   "naam": "Overheidsverantwoording",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 451,
+   "naam": "Gaswinning Noordzee",
+   "bovengebied": [
+    2,
+    105
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 452,
+   "naam": "Wanneer komt de brief?",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 453,
+   "naam": "Antwoordafwachting",
+   "bovengebied": [
+    2,
+    28
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 454,
+   "naam": "Missieafweging",
+   "bovengebied": [
+    2,
+    22
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 455,
+   "naam": "Geitenhouderij",
+   "bovengebied": [
+    2,
+    78
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 458,
+   "naam": "Klimaatontkenning",
+   "bovengebied": [
+    2,
+    2
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 459,
+   "naam": "Schiphol",
+   "bovengebied": [
+    2,
+    19
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 460,
+   "naam": "Woord geven",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 461,
+   "naam": "Kostendelersnorm",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 465,
+   "naam": "Hoofdlijnenakkoord",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 466,
+   "naam": "Koers",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 469,
+   "naam": "Sectortransitie",
+   "bovengebied": [
+    2,
+    5
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 472,
+   "naam": "Kamerbestuur",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 473,
+   "naam": "Kabinetsverantwoording",
+   "bovengebied": [
+    2,
+    90
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 474,
+   "naam": "Vaccinpatenten",
+   "bovengebied": [
+    2,
+    31
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 475,
+   "naam": "Asielzoekers",
+   "bovengebied": [
+    2,
+    77
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 476,
+   "naam": "Partij voor de Dieren",
+   "bovengebied": [
+    2,
+    5
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 477,
+   "naam": "Nadenken",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 479,
+   "naam": "Maximumsnelheid",
+   "bovengebied": [
+    2,
+    47
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 480,
+   "naam": "Afghanistan",
+   "bovengebied": [
+    2,
+    114
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 482,
+   "naam": "Leeruitkomsten",
+   "bovengebied": [
+    2,
+    44
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 483,
+   "naam": "Kwaliteit",
+   "bovengebied": [
+    2,
+    3
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 484,
+   "naam": "Informatievoorziening",
+   "bovengebied": [
+    2,
+    83
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 486,
+   "naam": "Dorpsbehoud",
+   "bovengebied": [
+    2,
+    9
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 487,
+   "naam": "Zwarte Piet",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 488,
+   "naam": "MFK",
+   "bovengebied": [
+    2,
+    23
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 489,
+   "naam": "Hersteloperatie",
+   "bovengebied": [
+    2,
+    98
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 491,
+   "naam": "Termijnafspraken",
+   "bovengebied": [
+    2,
+    40
+   ]
+  },
+  {
+   "niveau": 3,
+   "id": 493,
+   "naam": "Kamerfuncties",
+   "bovengebied": [
+    2,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 51,
+   "naam": "Mbo-rechtshandhaving",
+   "bovengebied": [
+    3,
+    45
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 53,
+   "naam": "Staalindustrie",
+   "bovengebied": [
+    3,
+    52
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 75,
+   "naam": "Kaderrichtlijn Water",
+   "bovengebied": [
+    3,
+    69
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 83,
+   "naam": "Vogelgriep",
+   "bovengebied": [
+    3,
+    79
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 115,
+   "naam": "KLM",
+   "bovengebied": [
+    3,
+    121
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 130,
+   "naam": "Armoede",
+   "bovengebied": [
+    3,
+    99
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 154,
+   "naam": "Aan de voorzitter",
+   "bovengebied": [
+    3,
+    130
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 165,
+   "naam": "Opvang",
+   "bovengebied": [
+    3,
+    132
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 186,
+   "naam": "Testverplichting",
+   "bovengebied": [
+    3,
+    165
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 189,
+   "naam": "Versnelling",
+   "bovengebied": [
+    3,
+    149
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 197,
+   "naam": "Advies",
+   "bovengebied": [
+    3,
+    102
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 209,
+   "naam": "Klimaatambitie",
+   "bovengebied": [
+    3,
+    174
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 210,
+   "naam": "Voorwaardelijke steun",
+   "bovengebied": [
+    3,
+    211
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 214,
+   "naam": "Antisemitisme",
+   "bovengebied": [
+    3,
+    212
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 243,
+   "naam": "Zorgfraude",
+   "bovengebied": [
+    3,
+    248
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 246,
+   "naam": "Boeren",
+   "bovengebied": [
+    3,
+    209
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 248,
+   "naam": "Wooncrisis",
+   "bovengebied": [
+    3,
+    250
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 255,
+   "naam": "Funderingsproblemen",
+   "bovengebied": [
+    3,
+    235
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 260,
+   "naam": "Procedurale overdracht",
+   "bovengebied": [
+    3,
+    229
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 268,
+   "naam": "Evaluatiecyclus",
+   "bovengebied": [
+    3,
+    189
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 270,
+   "naam": "Strafvordering",
+   "bovengebied": [
+    3,
+    233
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 282,
+   "naam": "Termijn",
+   "bovengebied": [
+    3,
+    276
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 288,
+   "naam": "Terugkoppeling",
+   "bovengebied": [
+    3,
+    277
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 297,
+   "naam": "Venezuela-crisis",
+   "bovengebied": [
+    3,
+    240
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 300,
+   "naam": "Kabinetsformatie",
+   "bovengebied": [
+    3,
+    245
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 311,
+   "naam": "Vestigingsklimaat",
+   "bovengebied": [
+    3,
+    220
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 314,
+   "naam": "Vluchtencapaciteit",
+   "bovengebied": [
+    3,
+    292
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 333,
+   "naam": "Amendementenprocedure",
+   "bovengebied": [
+    3,
+    265
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 334,
+   "naam": "Formatie",
+   "bovengebied": [
+    3,
+    228
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 342,
+   "naam": "Uitvoeringsproblematiek",
+   "bovengebied": [
+    3,
+    310
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 372,
+   "naam": "Toezeggingen",
+   "bovengebied": [
+    3,
+    258
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 375,
+   "naam": "Mevrouw Bouchallikh",
+   "bovengebied": [
+    3,
+    270
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 411,
+   "naam": "Belastingdruk",
+   "bovengebied": [
+    3,
+    312
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 415,
+   "naam": "Dank voorzitter, twee moties",
+   "bovengebied": [
+    3,
+    301
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 422,
+   "naam": "Rapportage",
+   "bovengebied": [
+    3,
+    273
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 424,
+   "naam": "Daadkracht",
+   "bovengebied": [
+    3,
+    278
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 427,
+   "naam": "Amendementenbehandeling",
+   "bovengebied": [
+    3,
+    326
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 449,
+   "naam": "Medezeggenschap",
+   "bovengebied": [
+    3,
+    340
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 459,
+   "naam": "Demissionaire fase",
+   "bovengebied": [
+    3,
+    354
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 460,
+   "naam": "Vraag van ambtsgenoot",
+   "bovengebied": [
+    3,
+    3
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 461,
+   "naam": "Betaalbaarheid",
+   "bovengebied": [
+    3,
+    7
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 462,
+   "naam": "Winstbelasting",
+   "bovengebied": [
+    3,
+    8
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 468,
+   "naam": "Toezicht",
+   "bovengebied": [
+    3,
+    82
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 469,
+   "naam": "Participatie",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 470,
+   "naam": "Tolvrijheid",
+   "bovengebied": [
+    3,
+    1
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 471,
+   "naam": "Budget",
+   "bovengebied": [
+    3,
+    3
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 474,
+   "naam": "Lintjesvoordrachten",
+   "bovengebied": [
+    3,
+    9
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 475,
+   "naam": "Derogatiewetgeving",
+   "bovengebied": [
+    3,
+    80
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 476,
+   "naam": "Gaat de minister?",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 477,
+   "naam": "Wetenschapsfinanciering",
+   "bovengebied": [
+    3,
+    361
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 478,
+   "naam": "Conversiehandelingen",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 479,
+   "naam": "Natura 2000-doelen",
+   "bovengebied": [
+    3,
+    25
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 480,
+   "naam": "Qatar-debat",
+   "bovengebied": [
+    3,
+    22
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 481,
+   "naam": "Toezicht",
+   "bovengebied": [
+    3,
+    299
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 483,
+   "naam": "Nationale koppen",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 484,
+   "naam": "Huwelijkse gevangenschap",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 485,
+   "naam": "Ruimtelijke ordening",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 486,
+   "naam": "Assad-regime",
+   "bovengebied": [
+    3,
+    22
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 487,
+   "naam": "Wetenschappelijke onafhankelijkheid",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 490,
+   "naam": "Maatschappelijke diensttijd",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 491,
+   "naam": "Terrorismebestrijding",
+   "bovengebied": [
+    3,
+    21
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 492,
+   "naam": "Coalitieverhoudingen",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 493,
+   "naam": "Bestuurlijke verhoudingen",
+   "bovengebied": [
+    3,
+    24
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 494,
+   "naam": "Slot",
+   "bovengebied": [
+    3,
+    6
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 495,
+   "naam": "Aanspreken voorzitter",
+   "bovengebied": [
+    3,
+    6
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 496,
+   "naam": "Gehandicapten",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 497,
+   "naam": "Radarlocatie",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 498,
+   "naam": "Dekolonisatie",
+   "bovengebied": [
+    3,
+    79
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 501,
+   "naam": "Ventilatie",
+   "bovengebied": [
+    3,
+    3
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 503,
+   "naam": "Rechtsstaat",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 504,
+   "naam": "Corporatiefinanciën",
+   "bovengebied": [
+    3,
+    7
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 505,
+   "naam": "Gasafhankelijkheid",
+   "bovengebied": [
+    3,
+    1
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 507,
+   "naam": "Minimumloon",
+   "bovengebied": [
+    3,
+    99
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 508,
+   "naam": "Regionale voorzieningen",
+   "bovengebied": [
+    3,
+    367
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 509,
+   "naam": "Woord aan NSC",
+   "bovengebied": [
+    3,
+    392
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 510,
+   "naam": "Begroting",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 512,
+   "naam": "Parlementaire controle",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 513,
+   "naam": "Scholingsfinanciering",
+   "bovengebied": [
+    3,
+    325
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 514,
+   "naam": "Passend onderwijs",
+   "bovengebied": [
+    3,
+    3
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 517,
+   "naam": "Bouwveiligheid",
+   "bovengebied": [
+    3,
+    7
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 518,
+   "naam": "Begroting",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 519,
+   "naam": "Kolenfase-uit",
+   "bovengebied": [
+    3,
+    83
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 520,
+   "naam": "Industrieconcurrentie",
+   "bovengebied": [
+    3,
+    1
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 521,
+   "naam": "Consumentenkrediet",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 522,
+   "naam": "Inkomensondersteuning",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 523,
+   "naam": "Wetgeving",
+   "bovengebied": [
+    3,
+    43
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 525,
+   "naam": "Punt van orde",
+   "bovengebied": [
+    3,
+    6
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 526,
+   "naam": "Aangifte",
+   "bovengebied": [
+    3,
+    10
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 527,
+   "naam": "Toezeggingen",
+   "bovengebied": [
+    3,
+    65
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 529,
+   "naam": "Energielabel",
+   "bovengebied": [
+    3,
+    7
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 530,
+   "naam": "Tijdsdruk",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 531,
+   "naam": "Toezeggingen",
+   "bovengebied": [
+    3,
+    363
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 532,
+   "naam": "Kamerfuncties",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 533,
+   "naam": "Vraagstelling",
+   "bovengebied": [
+    3,
+    20
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 534,
+   "naam": "Stikstofreductie",
+   "bovengebied": [
+    3,
+    25
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 535,
+   "naam": "Tata Steel en verduurzaming van de industrie",
+   "bovengebied": [
+    3,
+    87
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 537,
+   "naam": "Productiviteitsgroei",
+   "bovengebied": [
+    3,
+    8
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 538,
+   "naam": "Basisvaardigheden",
+   "bovengebied": [
+    3,
+    170
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 541,
+   "naam": "Asiel Griekenland",
+   "bovengebied": [
+    3,
+    132
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 542,
+   "naam": "Gasimport",
+   "bovengebied": [
+    3,
+    122
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 544,
+   "naam": "Coalitiepolitiek",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 545,
+   "naam": "Woningcorporaties",
+   "bovengebied": [
+    3,
+    7
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 548,
+   "naam": "Beslisruimte",
+   "bovengebied": [
+    3,
+    278
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 551,
+   "naam": "Wetgeving",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 552,
+   "naam": "Kabinetstoezeggingen",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 554,
+   "naam": "Afrikaanse handelsstrategie",
+   "bovengebied": [
+    3,
+    37
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 555,
+   "naam": "Sportfinanciering",
+   "bovengebied": [
+    3,
+    35
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 556,
+   "naam": "Groningse schadeafhandeling",
+   "bovengebied": [
+    3,
+    124
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 557,
+   "naam": "Dierenwelzijn",
+   "bovengebied": [
+    3,
+    5
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 558,
+   "naam": "Bevolkingsonderzoek",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 561,
+   "naam": "Kamerlid",
+   "bovengebied": [
+    3,
+    6
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 562,
+   "naam": "Toestemming",
+   "bovengebied": [
+    3,
+    6
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 563,
+   "naam": "Begroting",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 566,
+   "naam": "Aanwijzingsbevoegdheid",
+   "bovengebied": [
+    3,
+    309
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 567,
+   "naam": "Werkloonspreiding",
+   "bovengebied": [
+    3,
+    99
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 570,
+   "naam": "CAF-herstel",
+   "bovengebied": [
+    3,
+    34
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 572,
+   "naam": "Dierenwelzijn buiten de veehouderij",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 573,
+   "naam": "Zorgberoepen",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 574,
+   "naam": "Debatplanning",
+   "bovengebied": [
+    3,
+    164
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 575,
+   "naam": "Kom erop terug",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 576,
+   "naam": "Gaswinning Waddenzee",
+   "bovengebied": [
+    3,
+    16
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 578,
+   "naam": "Winstuitkering",
+   "bovengebied": [
+    3,
+    4
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 579,
+   "naam": "Parlementaire controle",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 580,
+   "naam": "Motie",
+   "bovengebied": [
+    3,
+    270
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 582,
+   "naam": "Tijdelijke huurcontracten",
+   "bovengebied": [
+    3,
+    7
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 584,
+   "naam": "Rohingya",
+   "bovengebied": [
+    3,
+    240
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 585,
+   "naam": "Brief voor de zomer",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 586,
+   "naam": "Toezicht",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 587,
+   "naam": "Vliegverboden",
+   "bovengebied": [
+    3,
+    165
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 588,
+   "naam": "Beschermingsmiddelen",
+   "bovengebied": [
+    3,
+    14
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 589,
+   "naam": "Constitutionele toetsing",
+   "bovengebied": [
+    3,
+    24
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 590,
+   "naam": "Dank voor de toezegging",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 593,
+   "naam": "Oversterfte",
+   "bovengebied": [
+    3,
+    30
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 594,
+   "naam": "Terugkeer",
+   "bovengebied": [
+    3,
+    9
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 596,
+   "naam": "Hervorming",
+   "bovengebied": [
+    3,
+    209
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 597,
+   "naam": "Partijpolitiek",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 598,
+   "naam": "Coalitie",
+   "bovengebied": [
+    3,
+    245
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 600,
+   "naam": "Glyfosaat",
+   "bovengebied": [
+    3,
+    47
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 601,
+   "naam": "Digitaks",
+   "bovengebied": [
+    3,
+    23
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 602,
+   "naam": "Brief komt",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 603,
+   "naam": "Prinsjesdag",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 604,
+   "naam": "Begrotingscontrole",
+   "bovengebied": [
+    3,
+    351
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 605,
+   "naam": "Afwachten",
+   "bovengebied": [
+    3,
+    60
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 607,
+   "naam": "Omgevingsrecht",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 611,
+   "naam": "MKBA",
+   "bovengebied": [
+    3,
+    1
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 613,
+   "naam": "Rechtspraak",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 615,
+   "naam": "Veehouderijkrimpeling",
+   "bovengebied": [
+    3,
+    5
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 617,
+   "naam": "Ontwijkende antwoorden",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 618,
+   "naam": "Overleg",
+   "bovengebied": [
+    3,
+    299
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 619,
+   "naam": "Minister",
+   "bovengebied": [
+    3,
+    26
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 621,
+   "naam": "Zelfzorgmedicatie",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 623,
+   "naam": "Schengentoetreding",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 624,
+   "naam": "Toevoegingen",
+   "bovengebied": [
+    3,
+    6
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 625,
+   "naam": "Winst",
+   "bovengebied": [
+    3,
+    4
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 627,
+   "naam": "Deugdelijkheid",
+   "bovengebied": [
+    3,
+    136
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 630,
+   "naam": "Terreur",
+   "bovengebied": [
+    3,
+    216
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 632,
+   "naam": "Accijnzen",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 633,
+   "naam": "Kiesrecht",
+   "bovengebied": [
+    3,
+    111
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 634,
+   "naam": "Bestuurlijke autonomie",
+   "bovengebied": [
+    3,
+    3
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 635,
+   "naam": "Glastuinbouw",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 636,
+   "naam": "Islamofobie",
+   "bovengebied": [
+    3,
+    387
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 637,
+   "naam": "Interventies",
+   "bovengebied": [
+    3,
+    6
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 638,
+   "naam": "Salarissen",
+   "bovengebied": [
+    3,
+    4
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 639,
+   "naam": "Bereikbaarheidsnormen",
+   "bovengebied": [
+    3,
+    85
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 640,
+   "naam": "Termijnafspraken",
+   "bovengebied": [
+    3,
+    42
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 641,
+   "naam": "Regeringsvorming",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 642,
+   "naam": "Coalitieakkoord",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 643,
+   "naam": "Mevrouw Bromet",
+   "bovengebied": [
+    3,
+    198
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 645,
+   "naam": "Interventie",
+   "bovengebied": [
+    3,
+    6
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 646,
+   "naam": "Procedeerteksten",
+   "bovengebied": [
+    3,
+    201
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 647,
+   "naam": "Partijcontrole",
+   "bovengebied": [
+    3,
+    43
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 648,
+   "naam": "Coalitiebeheersing",
+   "bovengebied": [
+    3,
+    43
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 649,
+   "naam": "Partneralimentatie",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 650,
+   "naam": "Vaccinlogistiek",
+   "bovengebied": [
+    3,
+    30
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 651,
+   "naam": "MIRT",
+   "bovengebied": [
+    3,
+    441
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 652,
+   "naam": "Doorstroomvennootschappen",
+   "bovengebied": [
+    3,
+    220
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 653,
+   "naam": "Terugkomers",
+   "bovengebied": [
+    3,
+    42
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 654,
+   "naam": "Wetgevingsoverleg",
+   "bovengebied": [
+    3,
+    265
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 656,
+   "naam": "Veiligheid",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 659,
+   "naam": "Overdracht woord",
+   "bovengebied": [
+    3,
+    460
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 660,
+   "naam": "Dierenmishandeling",
+   "bovengebied": [
+    3,
+    5
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 661,
+   "naam": "Werkgelegenheid",
+   "bovengebied": [
+    3,
+    184
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 662,
+   "naam": "Capaciteitscrisis",
+   "bovengebied": [
+    3,
+    46
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 664,
+   "naam": "Verantwoording",
+   "bovengebied": [
+    3,
+    450
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 666,
+   "naam": "Btw",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 670,
+   "naam": "Oordeel kamer",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 671,
+   "naam": "Informatieplicht",
+   "bovengebied": [
+    3,
+    144
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 674,
+   "naam": "Graus",
+   "bovengebied": [
+    3,
+    6
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 675,
+   "naam": "Politie-inzet",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 676,
+   "naam": "Gecombineerde geslachtsnaam",
+   "bovengebied": [
+    3,
+    58
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 677,
+   "naam": "Varend ontgassen",
+   "bovengebied": [
+    3,
+    123
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 678,
+   "naam": "Plastic",
+   "bovengebied": [
+    3,
+    67
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 679,
+   "naam": "China",
+   "bovengebied": [
+    3,
+    37
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 682,
+   "naam": "Uitvoering",
+   "bovengebied": [
+    3,
+    149
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 683,
+   "naam": "Uitvoeringszekerheid",
+   "bovengebied": [
+    3,
+    473
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 684,
+   "naam": "Instellingsaccreditatie",
+   "bovengebied": [
+    3,
+    3
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 685,
+   "naam": "Ziekenhuisfaillissementen",
+   "bovengebied": [
+    3,
+    4
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 686,
+   "naam": "Organisatie",
+   "bovengebied": [
+    3,
+    4
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 687,
+   "naam": "Afronding",
+   "bovengebied": [
+    3,
+    139
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 689,
+   "naam": "Begroting",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 691,
+   "naam": "Zwemveiligheid",
+   "bovengebied": [
+    3,
+    35
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 692,
+   "naam": "Verhuurderheffing",
+   "bovengebied": [
+    3,
+    7
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 693,
+   "naam": "Racismecrisis",
+   "bovengebied": [
+    3,
+    48
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 695,
+   "naam": "Verwateringsregeling",
+   "bovengebied": [
+    3,
+    8
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 696,
+   "naam": "Parlementaire controle",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 697,
+   "naam": "Minister?",
+   "bovengebied": [
+    3,
+    26
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 698,
+   "naam": "Informatieverstrekking",
+   "bovengebied": [
+    3,
+    264
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 699,
+   "naam": "Inspectie",
+   "bovengebied": [
+    3,
+    3
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 700,
+   "naam": "Routekaart",
+   "bovengebied": [
+    3,
+    14
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 701,
+   "naam": "Inburgeringswet",
+   "bovengebied": [
+    3,
+    21
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 702,
+   "naam": "Ruimtevaart",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 703,
+   "naam": "Woord aan SGP",
+   "bovengebied": [
+    3,
+    229
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 705,
+   "naam": "Mercosur",
+   "bovengebied": [
+    3,
+    37
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 708,
+   "naam": "Interfractieoverleg",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 709,
+   "naam": "Uitvoeringstoets",
+   "bovengebied": [
+    3,
+    31
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 711,
+   "naam": "Stage",
+   "bovengebied": [
+    3,
+    45
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 713,
+   "naam": "Migratieafspraken",
+   "bovengebied": [
+    3,
+    132
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 715,
+   "naam": "Zorgfinanciering",
+   "bovengebied": [
+    3,
+    169
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 716,
+   "naam": "5G-uitrol",
+   "bovengebied": [
+    3,
+    178
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 717,
+   "naam": "Clouddiensten",
+   "bovengebied": [
+    3,
+    17
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 718,
+   "naam": "Energiekosten",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 722,
+   "naam": "Mbo-studentenrechten",
+   "bovengebied": [
+    3,
+    45
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 723,
+   "naam": "Lerarenbeloning",
+   "bovengebied": [
+    3,
+    3
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 724,
+   "naam": "Fipronilcrisis",
+   "bovengebied": [
+    3,
+    5
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 726,
+   "naam": "Oorlog",
+   "bovengebied": [
+    3,
+    11
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 727,
+   "naam": "Niet op ingaan",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 728,
+   "naam": "Burgerberaad",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 729,
+   "naam": "Ondernemers en werknemers",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 730,
+   "naam": "Fractiedynamiek",
+   "bovengebied": [
+    3,
+    44
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 731,
+   "naam": "Koopkrachtbeeld",
+   "bovengebied": [
+    3,
+    8
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 732,
+   "naam": "Lastenverlichting",
+   "bovengebied": [
+    3,
+    8
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 733,
+   "naam": "Wetgevingscapaciteit",
+   "bovengebied": [
+    3,
+    102
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 734,
+   "naam": "Pacht",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 735,
+   "naam": "Schoolfinanciering",
+   "bovengebied": [
+    3,
+    3
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 737,
+   "naam": "Concentratie",
+   "bovengebied": [
+    3,
+    85
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 738,
+   "naam": "Eerst even",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 739,
+   "naam": "Nederlandse bank",
+   "bovengebied": [
+    3,
+    82
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 740,
+   "naam": "Familierecht",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 741,
+   "naam": "Vrijstellingspercentage",
+   "bovengebied": [
+    3,
+    8
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 742,
+   "naam": "Kabinetsplannen",
+   "bovengebied": [
+    3,
+    228
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 743,
+   "naam": "Mijn vraag?",
+   "bovengebied": [
+    3,
+    60
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 744,
+   "naam": "Kan de minister toezeggen?",
+   "bovengebied": [
+    3,
+    60
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 746,
+   "naam": "Piekbelasters",
+   "bovengebied": [
+    3,
+    25
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 747,
+   "naam": "Spreektijd",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 749,
+   "naam": "Personeelsvoorziening",
+   "bovengebied": [
+    3,
+    57
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 750,
+   "naam": "In tweede termijn",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 752,
+   "naam": "Raad van State",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 753,
+   "naam": "Overheidsfunctioneren",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 756,
+   "naam": "Huurmaximering",
+   "bovengebied": [
+    3,
+    7
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 758,
+   "naam": "Zorgstelsel",
+   "bovengebied": [
+    3,
+    66
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 759,
+   "naam": "Retorische afsluiting",
+   "bovengebied": [
+    3,
+    20
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 760,
+   "naam": "Experimenten",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 761,
+   "naam": "Bestuurlijke organisatie",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 763,
+   "naam": "Beantwoording",
+   "bovengebied": [
+    3,
+    26
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 764,
+   "naam": "Dank voorzitter, drie moties",
+   "bovengebied": [
+    3,
+    301
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 767,
+   "naam": "Sanctionering",
+   "bovengebied": [
+    3,
+    58
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 769,
+   "naam": "Investeringszekerheid",
+   "bovengebied": [
+    3,
+    1
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 770,
+   "naam": "Troepenonttrekking",
+   "bovengebied": [
+    3,
+    22
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 773,
+   "naam": "Jeugdhulpsysteem",
+   "bovengebied": [
+    3,
+    29
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 774,
+   "naam": "Loongroei",
+   "bovengebied": [
+    3,
+    351
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 775,
+   "naam": "De minister ...",
+   "bovengebied": [
+    3,
+    26
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 776,
+   "naam": "Vuurwerkverbod",
+   "bovengebied": [
+    3,
+    76
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 777,
+   "naam": "VluchtelingenWerk",
+   "bovengebied": [
+    3,
+    9
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 779,
+   "naam": "Wetgeving",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 780,
+   "naam": "Kamercontrole",
+   "bovengebied": [
+    3,
+    175
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 781,
+   "naam": "50plus",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 783,
+   "naam": "Europese defensie",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 784,
+   "naam": "Groenlinks",
+   "bovengebied": [
+    3,
+    59
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 785,
+   "naam": "F-35-verwerving",
+   "bovengebied": [
+    3,
+    11
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 786,
+   "naam": "Bankbalansen",
+   "bovengebied": [
+    3,
+    23
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 787,
+   "naam": "Uitvoerbaarheid",
+   "bovengebied": [
+    3,
+    217
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 788,
+   "naam": "Toezicht",
+   "bovengebied": [
+    3,
+    31
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 790,
+   "naam": "Groenstaal",
+   "bovengebied": [
+    3,
+    52
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 792,
+   "naam": "Academische vrijheid",
+   "bovengebied": [
+    3,
+    3
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 795,
+   "naam": "Douane",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 796,
+   "naam": "Gemeentelijke herindelingen",
+   "bovengebied": [
+    3,
+    24
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 799,
+   "naam": "Docenten",
+   "bovengebied": [
+    3,
+    3
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 801,
+   "naam": "Reizigersaantallen",
+   "bovengebied": [
+    3,
+    28
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 802,
+   "naam": "Grondgebondenheid",
+   "bovengebied": [
+    3,
+    5
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 803,
+   "naam": "Bosnië-stabiliteit",
+   "bovengebied": [
+    3,
+    22
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 804,
+   "naam": "Ambassadebewakers",
+   "bovengebied": [
+    3,
+    135
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 805,
+   "naam": "Handelsverdragen",
+   "bovengebied": [
+    3,
+    37
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 806,
+   "naam": "Giften",
+   "bovengebied": [
+    3,
+    161
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 808,
+   "naam": "Bedrijfsleven",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 809,
+   "naam": "Lastenverdeling",
+   "bovengebied": [
+    3,
+    8
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 810,
+   "naam": "Gemeentelijke uitvoering",
+   "bovengebied": [
+    3,
+    24
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 811,
+   "naam": "Kamerbetrokkenheid",
+   "bovengebied": [
+    3,
+    491
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 812,
+   "naam": "Verduurzaming",
+   "bovengebied": [
+    3,
+    108
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 813,
+   "naam": "Speellimieten",
+   "bovengebied": [
+    3,
+    103
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 814,
+   "naam": "Strafrechtelijke samenwerking",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 815,
+   "naam": "OMT-onafhankelijkheid",
+   "bovengebied": [
+    3,
+    14
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 816,
+   "naam": "Mevrouw Westerveld",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 817,
+   "naam": "Kringlooplandbouw",
+   "bovengebied": [
+    3,
+    5
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 818,
+   "naam": "Energierekening",
+   "bovengebied": [
+    3,
+    1
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 819,
+   "naam": "Klimaat <getal>",
+   "bovengebied": [
+    3,
+    87
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 820,
+   "naam": "Parlementaire procedure",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 821,
+   "naam": "Omzetdrempels",
+   "bovengebied": [
+    3,
+    8
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 822,
+   "naam": "Benemingswijze",
+   "bovengebied": [
+    3,
+    24
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 823,
+   "naam": "Kabinetssamenwerking",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 824,
+   "naam": "Keuzes",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 825,
+   "naam": "Begroting",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 827,
+   "naam": "Ruimtelijke inrichting",
+   "bovengebied": [
+    3,
+    235
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 828,
+   "naam": "Vrijheidsbeperkingen",
+   "bovengebied": [
+    3,
+    14
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 830,
+   "naam": "Netcongestie",
+   "bovengebied": [
+    3,
+    77
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 831,
+   "naam": "Jemen-conflict",
+   "bovengebied": [
+    3,
+    97
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 832,
+   "naam": "Inlichtingenvergaring",
+   "bovengebied": [
+    3,
+    11
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 833,
+   "naam": "Personeelsnorm",
+   "bovengebied": [
+    3,
+    230
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 834,
+   "naam": "Spreekrecht",
+   "bovengebied": [
+    3,
+    291
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 837,
+   "naam": "Kamerrelaties",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 838,
+   "naam": "Beleidsvoorbereiding",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 840,
+   "naam": "Migratiesaldo",
+   "bovengebied": [
+    3,
+    72
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 841,
+   "naam": "Slotopmerkingen",
+   "bovengebied": [
+    3,
+    6
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 842,
+   "naam": "Europese Unie",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 843,
+   "naam": "Tweeminutendebat aanvragen",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 845,
+   "naam": "Femicide",
+   "bovengebied": [
+    3,
+    10
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 846,
+   "naam": "Gevangenis",
+   "bovengebied": [
+    3,
+    284
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 848,
+   "naam": "Raad van State",
+   "bovengebied": [
+    3,
+    266
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 849,
+   "naam": "Informatieaanvraag",
+   "bovengebied": [
+    3,
+    102
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 850,
+   "naam": "Granulietstort",
+   "bovengebied": [
+    3,
+    39
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 852,
+   "naam": "Infrastructuur",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 853,
+   "naam": "Sociaal economisch",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 855,
+   "naam": "Dank voorzitter, één motie",
+   "bovengebied": [
+    3,
+    342
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 856,
+   "naam": "Formele akkoord",
+   "bovengebied": [
+    3,
+    95
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 857,
+   "naam": "CCS-bekostiging",
+   "bovengebied": [
+    3,
+    83
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 858,
+   "naam": "Zorgfinanciering",
+   "bovengebied": [
+    3,
+    4
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 861,
+   "naam": "Gemeentefinanciën",
+   "bovengebied": [
+    3,
+    24
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 863,
+   "naam": "Kabinetsbrieven",
+   "bovengebied": [
+    3,
+    65
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 866,
+   "naam": "Defensiematerieel",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 869,
+   "naam": "Bewaar ik",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 870,
+   "naam": "Slotreacties",
+   "bovengebied": [
+    3,
+    164
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 872,
+   "naam": "Adviescommissie",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 873,
+   "naam": "Toezeggingen",
+   "bovengebied": [
+    3,
+    249
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 874,
+   "naam": "Ministeriële reactie",
+   "bovengebied": [
+    3,
+    26
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 875,
+   "naam": "Lelystad Airport",
+   "bovengebied": [
+    3,
+    115
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 876,
+   "naam": "Veiligheidstoetsing",
+   "bovengebied": [
+    3,
+    3
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 878,
+   "naam": "Bouwproductie",
+   "bovengebied": [
+    3,
+    86
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 882,
+   "naam": "Marginale druk",
+   "bovengebied": [
+    3,
+    8
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 883,
+   "naam": "Besluitvorming",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 884,
+   "naam": "Voedselzekerheid",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 885,
+   "naam": "Jeugdbescherming",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 888,
+   "naam": "Informatieverzoek",
+   "bovengebied": [
+    3,
+    181
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 891,
+   "naam": "Kinderopvang",
+   "bovengebied": [
+    3,
+    30
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 892,
+   "naam": "Interruptieaantallen",
+   "bovengebied": [
+    3,
+    6
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 893,
+   "naam": "Materieelvernieuwing",
+   "bovengebied": [
+    3,
+    40
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 894,
+   "naam": "Streekomroepen",
+   "bovengebied": [
+    3,
+    41
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 895,
+   "naam": "Begroting",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 897,
+   "naam": "Lastendruk",
+   "bovengebied": [
+    3,
+    312
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 898,
+   "naam": "Externe inhuur",
+   "bovengebied": [
+    3,
+    36
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 901,
+   "naam": "Diversiteit",
+   "bovengebied": [
+    3,
+    3
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 904,
+   "naam": "Rode Zee",
+   "bovengebied": [
+    3,
+    13
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 905,
+   "naam": "Hawija",
+   "bovengebied": [
+    3,
+    117
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 906,
+   "naam": "Wijkverpleegkundige",
+   "bovengebied": [
+    3,
+    4
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 910,
+   "naam": "Uitleg",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 911,
+   "naam": "Beleidsvoorbereiding",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 912,
+   "naam": "Dank u wel voorzitter, één motie",
+   "bovengebied": [
+    3,
+    342
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 913,
+   "naam": "Geluidsreductie",
+   "bovengebied": [
+    3,
+    18
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 918,
+   "naam": "Dwangsommen",
+   "bovengebied": [
+    3,
+    9
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 919,
+   "naam": "Handhaving",
+   "bovengebied": [
+    3,
+    55
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 920,
+   "naam": "AERIUS",
+   "bovengebied": [
+    3,
+    5
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 921,
+   "naam": "Klimaatakkoord",
+   "bovengebied": [
+    3,
+    236
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 922,
+   "naam": "Inburgeringsplicht",
+   "bovengebied": [
+    3,
+    387
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 924,
+   "naam": "Accountancy",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 928,
+   "naam": "Aparte brief",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 929,
+   "naam": "Ambtelijke toezeggingen",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 932,
+   "naam": "Verwachtingsmanagement",
+   "bovengebied": [
+    3,
+    258
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 935,
+   "naam": "Vliegbewegingenbeheer",
+   "bovengebied": [
+    3,
+    18
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 936,
+   "naam": "Kwaliteitsborging",
+   "bovengebied": [
+    3,
+    45
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 937,
+   "naam": "Veerverbindingen",
+   "bovengebied": [
+    3,
+    5
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 938,
+   "naam": "Ambtsbericht",
+   "bovengebied": [
+    3,
+    110
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 939,
+   "naam": "Iraans regime",
+   "bovengebied": [
+    3,
+    54
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 940,
+   "naam": "Vragenuur",
+   "bovengebied": [
+    3,
+    19
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 941,
+   "naam": "Nationaliteitsrecht",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 942,
+   "naam": "Beroepsgeheim",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 943,
+   "naam": "Databankenrecht",
+   "bovengebied": [
+    3,
+    63
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 946,
+   "naam": "Regeerakkoord",
+   "bovengebied": [
+    3,
+    43
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 947,
+   "naam": "Toezeggingen",
+   "bovengebied": [
+    3,
+    60
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 950,
+   "naam": "Asiel",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 951,
+   "naam": "Energiearmut",
+   "bovengebied": [
+    3,
+    1
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 952,
+   "naam": "Emancipatie",
+   "bovengebied": [
+    3,
+    100
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 954,
+   "naam": "Risicoselectie",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 955,
+   "naam": "Interrupties en punt van orde",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 957,
+   "naam": "Tijdpad",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 960,
+   "naam": "Toezeggingen",
+   "bovengebied": [
+    3,
+    149
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 961,
+   "naam": "Memorie van toelichting",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 962,
+   "naam": "Ministerantwoord",
+   "bovengebied": [
+    3,
+    26
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 963,
+   "naam": "Kabinetsverantwoordelijkheid",
+   "bovengebied": [
+    3,
+    330
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 964,
+   "naam": "Gezondheidsborging",
+   "bovengebied": [
+    3,
+    52
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 965,
+   "naam": "Dank, voorzitter. Twee moties.",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 966,
+   "naam": "Lerarenregister",
+   "bovengebied": [
+    3,
+    3
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 971,
+   "naam": "Klimaatrechtvaardigheid",
+   "bovengebied": [
+    3,
+    174
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 972,
+   "naam": "Islamitische integratie",
+   "bovengebied": [
+    3,
+    21
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 973,
+   "naam": "Streefdatum",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 974,
+   "naam": "Sociaal beleid",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 975,
+   "naam": "Bestuursrecht",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 976,
+   "naam": "Voortgang",
+   "bovengebied": [
+    3,
+    65
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 978,
+   "naam": "Regionale luchthavens",
+   "bovengebied": [
+    3,
+    18
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 979,
+   "naam": "Bestuurlijke lasten",
+   "bovengebied": [
+    3,
+    3
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 981,
+   "naam": "Versterking",
+   "bovengebied": [
+    3,
+    16
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 982,
+   "naam": "Depositienormen",
+   "bovengebied": [
+    3,
+    25
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 986,
+   "naam": "Bestuurlijke uitvoering",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 991,
+   "naam": "Prijsplafond",
+   "bovengebied": [
+    3,
+    1
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 992,
+   "naam": "Sancties",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 994,
+   "naam": "Defensiesamenwerking",
+   "bovengebied": [
+    3,
+    40
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 995,
+   "naam": "Europees defensiesamenwerking",
+   "bovengebied": [
+    3,
+    40
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 996,
+   "naam": "Defensiebudget",
+   "bovengebied": [
+    3,
+    11
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 997,
+   "naam": "Rusland",
+   "bovengebied": [
+    3,
+    11
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 998,
+   "naam": "Veiligheid",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 999,
+   "naam": "Instellingszorg",
+   "bovengebied": [
+    3,
+    4
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1002,
+   "naam": "Per brief antwoorden",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1003,
+   "naam": "Inkomensverdeling",
+   "bovengebied": [
+    3,
+    44
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1004,
+   "naam": "Amendementen",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1005,
+   "naam": "Borging",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1008,
+   "naam": "Dekking",
+   "bovengebied": [
+    3,
+    218
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1010,
+   "naam": "Functioneren kamer",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1015,
+   "naam": "Budgetkeuzes",
+   "bovengebied": [
+    3,
+    43
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1016,
+   "naam": "Beleidsimplementatie",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1020,
+   "naam": "WMO",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1021,
+   "naam": "Tarieven",
+   "bovengebied": [
+    3,
+    28
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1022,
+   "naam": "Nationaliteitsverlies",
+   "bovengebied": [
+    3,
+    21
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1023,
+   "naam": "Planning",
+   "bovengebied": [
+    3,
+    81
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1024,
+   "naam": "Afspraken over het debat",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1026,
+   "naam": "Staatsrecht",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1028,
+   "naam": "Motieappreciatie",
+   "bovengebied": [
+    3,
+    92
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1029,
+   "naam": "Schoolveiligheid",
+   "bovengebied": [
+    3,
+    254
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1030,
+   "naam": "Lerareninstroom",
+   "bovengebied": [
+    3,
+    3
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1033,
+   "naam": "Drinkwatervoorziening",
+   "bovengebied": [
+    3,
+    69
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1034,
+   "naam": "Netcapaciteit",
+   "bovengebied": [
+    3,
+    83
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1035,
+   "naam": "Woordafgifte",
+   "bovengebied": [
+    3,
+    59
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1036,
+   "naam": "Cyberveiligheid",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1037,
+   "naam": "NAVO",
+   "bovengebied": [
+    3,
+    11
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1038,
+   "naam": "Oekraïense oorlog",
+   "bovengebied": [
+    3,
+    11
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1040,
+   "naam": "OM-afdoening",
+   "bovengebied": [
+    3,
+    10
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1041,
+   "naam": "Democratie",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1043,
+   "naam": "Informatieverzoek",
+   "bovengebied": [
+    3,
+    93
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1046,
+   "naam": "Kamercontrole",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1048,
+   "naam": "Dat was het",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1049,
+   "naam": "Afvalbeheer",
+   "bovengebied": [
+    3,
+    33
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1051,
+   "naam": "Oorlogsgetroffenen",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1052,
+   "naam": "VTH-stelsel",
+   "bovengebied": [
+    3,
+    148
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1054,
+   "naam": "Bekostigingssturing",
+   "bovengebied": [
+    3,
+    66
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1055,
+   "naam": "Afsluitingen",
+   "bovengebied": [
+    3,
+    81
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1056,
+   "naam": "Politiebudget",
+   "bovengebied": [
+    3,
+    222
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1057,
+   "naam": "Toezegging uitstellen",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1058,
+   "naam": "Toezeggingen doen",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1059,
+   "naam": "Plannen",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1060,
+   "naam": "Studiefinanciering",
+   "bovengebied": [
+    3,
+    3
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1062,
+   "naam": "Klimaatfinanciering",
+   "bovengebied": [
+    3,
+    1
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1065,
+   "naam": "Veteranenbelasting",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1066,
+   "naam": "Transferunie",
+   "bovengebied": [
+    3,
+    23
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1067,
+   "naam": "Na het zomerreces",
+   "bovengebied": [
+    3,
+    363
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1068,
+   "naam": "Onbegrip",
+   "bovengebied": [
+    3,
+    20
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1069,
+   "naam": "Werkloonsbeloning",
+   "bovengebied": [
+    3,
+    267
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1070,
+   "naam": "Minimumbelasting",
+   "bovengebied": [
+    3,
+    8
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1072,
+   "naam": "Afwachten",
+   "bovengebied": [
+    3,
+    105
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1073,
+   "naam": "Toezeggingen",
+   "bovengebied": [
+    3,
+    31
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1074,
+   "naam": "Dekking",
+   "bovengebied": [
+    3,
+    112
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1075,
+   "naam": "Ministeriële reactie",
+   "bovengebied": [
+    3,
+    60
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1079,
+   "naam": "Groningenveldschade",
+   "bovengebied": [
+    3,
+    16
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1080,
+   "naam": "NAM",
+   "bovengebied": [
+    3,
+    16
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1081,
+   "naam": "Diertransport",
+   "bovengebied": [
+    3,
+    5
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1082,
+   "naam": "Politie-ICT",
+   "bovengebied": [
+    3,
+    17
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1084,
+   "naam": "Jeugdhulpfinanciering",
+   "bovengebied": [
+    3,
+    29
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1087,
+   "naam": "Gemeentelijke uitvoering",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1089,
+   "naam": "Dank u, mevrouw de voorzitter.",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1090,
+   "naam": "Toegankelijkheid",
+   "bovengebied": [
+    3,
+    3
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1091,
+   "naam": "Handelsmaatregelen",
+   "bovengebied": [
+    3,
+    283
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1092,
+   "naam": "Regulering",
+   "bovengebied": [
+    3,
+    73
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1093,
+   "naam": "Stikstofreductie",
+   "bovengebied": [
+    3,
+    5
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1095,
+   "naam": "Wijkverpleging",
+   "bovengebied": [
+    3,
+    4
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1096,
+   "naam": "Strafeffectiviteit",
+   "bovengebied": [
+    3,
+    46
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1097,
+   "naam": "Strafmeters",
+   "bovengebied": [
+    3,
+    10
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1100,
+   "naam": "Sociaal beleid",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1101,
+   "naam": "Zelfstandigen",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1107,
+   "naam": "Kabinet",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1108,
+   "naam": "PALLAS-reactor",
+   "bovengebied": [
+    3,
+    79
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1111,
+   "naam": "Mbo-status",
+   "bovengebied": [
+    3,
+    45
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1112,
+   "naam": "Lerarencompensatie",
+   "bovengebied": [
+    3,
+    3
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1116,
+   "naam": "Nareis",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1117,
+   "naam": "Wooncoöperaties",
+   "bovengebied": [
+    3,
+    7
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1118,
+   "naam": "Wetenschappelijke advisering",
+   "bovengebied": [
+    3,
+    14
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1119,
+   "naam": "Gebouwde omgeving",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1121,
+   "naam": "Financiering",
+   "bovengebied": [
+    3,
+    50
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1122,
+   "naam": "Industrie",
+   "bovengebied": [
+    3,
+    87
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1123,
+   "naam": "Fossiele brandstoffen",
+   "bovengebied": [
+    3,
+    1
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1124,
+   "naam": "Procedurele interactie",
+   "bovengebied": [
+    3,
+    19
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1125,
+   "naam": "Anti-witwas",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1128,
+   "naam": "Tweeschijvenstelsel",
+   "bovengebied": [
+    3,
+    8
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1129,
+   "naam": "Koopkrachtverdeling",
+   "bovengebied": [
+    3,
+    8
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1130,
+   "naam": "Reageren op minister",
+   "bovengebied": [
+    3,
+    26
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1131,
+   "naam": "Kabinetshandelen",
+   "bovengebied": [
+    3,
+    335
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1133,
+   "naam": "Investeringen",
+   "bovengebied": [
+    3,
+    340
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1134,
+   "naam": "Kwint",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1136,
+   "naam": "Exportkredietverzekeringen",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1137,
+   "naam": "Houtstookbeperking",
+   "bovengebied": [
+    3,
+    1
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1138,
+   "naam": "Vergunningverlening",
+   "bovengebied": [
+    3,
+    25
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1139,
+   "naam": "Doelvervulling",
+   "bovengebied": [
+    3,
+    236
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1141,
+   "naam": "Industriële concurrentiekracht",
+   "bovengebied": [
+    3,
+    1
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1142,
+   "naam": "Kindermishandeling",
+   "bovengebied": [
+    3,
+    171
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1143,
+   "naam": "Slachtoffers",
+   "bovengebied": [
+    3,
+    10
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1144,
+   "naam": "Meevallersformule",
+   "bovengebied": [
+    3,
+    8
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1145,
+   "naam": "Verdeling",
+   "bovengebied": [
+    3,
+    8
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1146,
+   "naam": "Werkende armen",
+   "bovengebied": [
+    3,
+    8
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1150,
+   "naam": "Evaluatietermijnen",
+   "bovengebied": [
+    3,
+    102
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1151,
+   "naam": "Onderwijsvrijheid",
+   "bovengebied": [
+    3,
+    254
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1152,
+   "naam": "Dank voor coulance",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1153,
+   "naam": "Ambassades",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1154,
+   "naam": "Flexwoningen",
+   "bovengebied": [
+    3,
+    7
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1155,
+   "naam": "Harmonisatie",
+   "bovengebied": [
+    3,
+    279
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1156,
+   "naam": "Goederenvervoer",
+   "bovengebied": [
+    3,
+    28
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1157,
+   "naam": "Huishoudelijke energiekosten",
+   "bovengebied": [
+    3,
+    1
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1158,
+   "naam": "Ouderenzorg",
+   "bovengebied": [
+    3,
+    4
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1159,
+   "naam": "Eurostabiliteit",
+   "bovengebied": [
+    3,
+    23
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1161,
+   "naam": "Inkomensprikkels",
+   "bovengebied": [
+    3,
+    44
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1163,
+   "naam": "Termijnzekerheid",
+   "bovengebied": [
+    3,
+    60
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1164,
+   "naam": "Strategische technologie",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1167,
+   "naam": "Natuur",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1170,
+   "naam": "Hybride warmtepompen",
+   "bovengebied": [
+    3,
+    75
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1171,
+   "naam": "Industriële Transitie",
+   "bovengebied": [
+    3,
+    1
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1172,
+   "naam": "Fossiele subsidies",
+   "bovengebied": [
+    3,
+    1
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1173,
+   "naam": "Cryptovaluta",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1174,
+   "naam": "Integrale bekostiging",
+   "bovengebied": [
+    3,
+    4
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1176,
+   "naam": "Doxing",
+   "bovengebied": [
+    3,
+    10
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1179,
+   "naam": "Wetsvorming",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1180,
+   "naam": "Interactieve afsluiting",
+   "bovengebied": [
+    3,
+    131
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1182,
+   "naam": "Kabinetsbrieven",
+   "bovengebied": [
+    3,
+    273
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1183,
+   "naam": "Informatievoorziening",
+   "bovengebied": [
+    3,
+    491
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1184,
+   "naam": "Luchthavenverkeerbesluit",
+   "bovengebied": [
+    3,
+    292
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1185,
+   "naam": "Levensonderhoud",
+   "bovengebied": [
+    3,
+    308
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1188,
+   "naam": "Migratiedeals",
+   "bovengebied": [
+    3,
+    84
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1189,
+   "naam": "Duurzaam Ondernemen",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1190,
+   "naam": "Verduurzamingsfinanciering",
+   "bovengebied": [
+    3,
+    1
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1192,
+   "naam": "Groen gas",
+   "bovengebied": [
+    3,
+    1
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1193,
+   "naam": "Kamerleden",
+   "bovengebied": [
+    3,
+    19
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1194,
+   "naam": "Afsluiting",
+   "bovengebied": [
+    3,
+    6
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1196,
+   "naam": "Zorgtoegankelijkheid",
+   "bovengebied": [
+    3,
+    4
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1197,
+   "naam": "Capaciteitsbeheersing",
+   "bovengebied": [
+    3,
+    10
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1198,
+   "naam": "Capaciteitstekort",
+   "bovengebied": [
+    3,
+    10
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1200,
+   "naam": "Belastingstelsel",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1202,
+   "naam": "Implementatie",
+   "bovengebied": [
+    3,
+    217
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1203,
+   "naam": "Uitvoeringsbeleid",
+   "bovengebied": [
+    3,
+    367
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1205,
+   "naam": "Geloofwaardigheid",
+   "bovengebied": [
+    3,
+    31
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1207,
+   "naam": "Parlementaire controle",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1208,
+   "naam": "Voortgang",
+   "bovengebied": [
+    3,
+    450
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1209,
+   "naam": "Woord aan Dobbe",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1210,
+   "naam": "Woord aan Dik-Faber",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1211,
+   "naam": "Landspakketten",
+   "bovengebied": [
+    3,
+    33
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1215,
+   "naam": "Huurprijsstijgingen",
+   "bovengebied": [
+    3,
+    7
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1216,
+   "naam": "Buitengrenzen",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1217,
+   "naam": "Infrabudget",
+   "bovengebied": [
+    3,
+    441
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1218,
+   "naam": "Deradicalisering",
+   "bovengebied": [
+    3,
+    71
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1219,
+   "naam": "Asscher",
+   "bovengebied": [
+    3,
+    6
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1220,
+   "naam": "Soevereiniteit",
+   "bovengebied": [
+    3,
+    11
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1222,
+   "naam": "Cyberweerbaarheid",
+   "bovengebied": [
+    3,
+    147
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1223,
+   "naam": "Aangiftenregistratie",
+   "bovengebied": [
+    3,
+    309
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1224,
+   "naam": "Toerisme",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1228,
+   "naam": "Termijnafspraken",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1229,
+   "naam": "Terugkoppeling",
+   "bovengebied": [
+    3,
+    42
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1230,
+   "naam": "ATR-toetsing",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1231,
+   "naam": "Parlementaire controle",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1232,
+   "naam": "Bestuurlijke integriteit",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1233,
+   "naam": "Onbeantwoorde vragen",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1234,
+   "naam": "Begrotingsrecht",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1237,
+   "naam": "OMT-Advies",
+   "bovengebied": [
+    3,
+    14
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1238,
+   "naam": "Landbouwtransitie",
+   "bovengebied": [
+    3,
+    69
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1239,
+   "naam": "Elektrificatie",
+   "bovengebied": [
+    3,
+    78
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1240,
+   "naam": "Iran",
+   "bovengebied": [
+    3,
+    54
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1242,
+   "naam": "OVA-ruimte",
+   "bovengebied": [
+    3,
+    4
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1243,
+   "naam": "Digitale soevereiniteit",
+   "bovengebied": [
+    3,
+    17
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1244,
+   "naam": "Onlineveiligheid",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1248,
+   "naam": "Onduidelijkheid",
+   "bovengebied": [
+    3,
+    20
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1249,
+   "naam": "Btw-verlaagde tarieven",
+   "bovengebied": [
+    3,
+    8
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1250,
+   "naam": "Briefing",
+   "bovengebied": [
+    3,
+    93
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1251,
+   "naam": "Toezicht",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1252,
+   "naam": "Budgetrecht",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1253,
+   "naam": "Uitvoeringsbeleid",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1254,
+   "naam": "Parlementaire controle",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1255,
+   "naam": "Overleg",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1256,
+   "naam": "Stint",
+   "bovengebied": [
+    3,
+    3
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1260,
+   "naam": "Buitenstedelijk bouwen",
+   "bovengebied": [
+    3,
+    7
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1261,
+   "naam": "Buitenlandse Zaken",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1262,
+   "naam": "Nevenschade",
+   "bovengebied": [
+    3,
+    14
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1264,
+   "naam": "Afstandsnorm",
+   "bovengebied": [
+    3,
+    232
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1265,
+   "naam": "Energiebelasting",
+   "bovengebied": [
+    3,
+    1
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1266,
+   "naam": "Participatieverklaring",
+   "bovengebied": [
+    3,
+    21
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1267,
+   "naam": "Interactieve correcties",
+   "bovengebied": [
+    3,
+    130
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1268,
+   "naam": "Protocol",
+   "bovengebied": [
+    3,
+    6
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1271,
+   "naam": "Zorgcapaciteit",
+   "bovengebied": [
+    3,
+    230
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1272,
+   "naam": "Strafrechtelijke maatregelen",
+   "bovengebied": [
+    3,
+    46
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1273,
+   "naam": "Regeringsbeleid",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1274,
+   "naam": "Vermogenswinstbelasting",
+   "bovengebied": [
+    3,
+    8
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1278,
+   "naam": "Brief afwachten",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1279,
+   "naam": "Herstel",
+   "bovengebied": [
+    3,
+    31
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1280,
+   "naam": "Ministeriële toelichting",
+   "bovengebied": [
+    3,
+    60
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1281,
+   "naam": "Parlementaire controle",
+   "bovengebied": [
+    3,
+    189
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1282,
+   "naam": "Kamercontrole",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1283,
+   "naam": "Dank u, voorzitter. Twee moties.",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1284,
+   "naam": "Recreatiewoningen",
+   "bovengebied": [
+    3,
+    250
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1286,
+   "naam": "Toeristische verhuur",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1287,
+   "naam": "Kraakverbod",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1288,
+   "naam": "Weekendscholen",
+   "bovengebied": [
+    3,
+    212
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1289,
+   "naam": "Integratiepolarisatie",
+   "bovengebied": [
+    3,
+    21
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1291,
+   "naam": "Bosnië, Herzegovina, Kosovo",
+   "bovengebied": [
+    3,
+    11
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1292,
+   "naam": "EMF",
+   "bovengebied": [
+    3,
+    23
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1293,
+   "naam": "Parlementaire procedure",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1295,
+   "naam": "Retractaties",
+   "bovengebied": [
+    3,
+    20
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1297,
+   "naam": "Staatsbestel",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1298,
+   "naam": "Tweede termijn",
+   "bovengebied": [
+    3,
+    42
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1299,
+   "naam": "Lokaal bestuur",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1300,
+   "naam": "Economie",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1301,
+   "naam": "Antwoord uitstellen",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1302,
+   "naam": "Kamers",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1303,
+   "naam": "Ministeriële reactie",
+   "bovengebied": [
+    3,
+    26
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1304,
+   "naam": "Kamerrelatie",
+   "bovengebied": [
+    3,
+    258
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1305,
+   "naam": "Besluitvorming",
+   "bovengebied": [
+    3,
+    175
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1306,
+   "naam": "Staatsinrichting",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1309,
+   "naam": "Tot slot",
+   "bovengebied": [
+    3,
+    319
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1310,
+   "naam": "Universiteiten",
+   "bovengebied": [
+    3,
+    361
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1317,
+   "naam": "Godsdienstvrijheid",
+   "bovengebied": [
+    3,
+    14
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1318,
+   "naam": "Vaststelling staatloosheid",
+   "bovengebied": [
+    3,
+    9
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1319,
+   "naam": "Afval",
+   "bovengebied": [
+    3,
+    67
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1320,
+   "naam": "Koopvaardijbeveiliging",
+   "bovengebied": [
+    3,
+    94
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1321,
+   "naam": "Vraagverwerking",
+   "bovengebied": [
+    3,
+    19
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1322,
+   "naam": "Uitzendverbod",
+   "bovengebied": [
+    3,
+    17
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1323,
+   "naam": "Loonkloof",
+   "bovengebied": [
+    3,
+    17
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1325,
+   "naam": "Sociaal minimum",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1326,
+   "naam": "Alleenverdieners",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1328,
+   "naam": "Schuldenaanpak",
+   "bovengebied": [
+    3,
+    310
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1332,
+   "naam": "Friese taal",
+   "bovengebied": [
+    3,
+    3
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1333,
+   "naam": "Arbeidsmarktkoppeling",
+   "bovengebied": [
+    3,
+    159
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1335,
+   "naam": "Wapenexport naar Israël",
+   "bovengebied": [
+    3,
+    13
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1336,
+   "naam": "Huurverhoging",
+   "bovengebied": [
+    3,
+    7
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1337,
+   "naam": "Soevereiniteit",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1338,
+   "naam": "Prijsonderhandelingen",
+   "bovengebied": [
+    3,
+    51
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1339,
+   "naam": "Geothermie",
+   "bovengebied": [
+    3,
+    232
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1340,
+   "naam": "Bedrijfsduurverlenging",
+   "bovengebied": [
+    3,
+    1
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1341,
+   "naam": "Postcovidzorg",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1342,
+   "naam": "Zekerheidsrechten",
+   "bovengebied": [
+    3,
+    211
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1348,
+   "naam": "Kiesstelsel",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1349,
+   "naam": "Overheidsfinanciën",
+   "bovengebied": [
+    3,
+    8
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1351,
+   "naam": "Gemeentelijke rol",
+   "bovengebied": [
+    3,
+    24
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1352,
+   "naam": "Kamerbeheersing",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1353,
+   "naam": "Parlementaire controle",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1361,
+   "naam": "Investeringscapaciteit",
+   "bovengebied": [
+    3,
+    7
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1362,
+   "naam": "Natuurherstel",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1363,
+   "naam": "Keuzehulp onafhankelijkheid",
+   "bovengebied": [
+    3,
+    68
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1364,
+   "naam": "Effectiviteit",
+   "bovengebied": [
+    3,
+    73
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1365,
+   "naam": "Beheersing",
+   "bovengebied": [
+    3,
+    9
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1366,
+   "naam": "Asielopvang",
+   "bovengebied": [
+    3,
+    9
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1367,
+   "naam": "Ketengerechtvaardigdheid",
+   "bovengebied": [
+    3,
+    5
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1368,
+   "naam": "Verdienmodel",
+   "bovengebied": [
+    3,
+    5
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1369,
+   "naam": "Woord aan een collega",
+   "bovengebied": [
+    3,
+    401
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1370,
+   "naam": "Voorzitter,",
+   "bovengebied": [
+    3,
+    185
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1372,
+   "naam": "Hardheidsclausule",
+   "bovengebied": [
+    3,
+    34
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1373,
+   "naam": "Private equity",
+   "bovengebied": [
+    3,
+    98
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1374,
+   "naam": "Arbeidseis",
+   "bovengebied": [
+    3,
+    98
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1375,
+   "naam": "Vergoedingen",
+   "bovengebied": [
+    3,
+    61
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1378,
+   "naam": "Terugwijzing",
+   "bovengebied": [
+    3,
+    20
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1379,
+   "naam": "Lastenkader",
+   "bovengebied": [
+    3,
+    8
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1380,
+   "naam": "Zzp-status",
+   "bovengebied": [
+    3,
+    36
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1382,
+   "naam": "Wetgeving",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1384,
+   "naam": "Antwoord",
+   "bovengebied": [
+    3,
+    26
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1386,
+   "naam": "Informatie van de minister",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1389,
+   "naam": "WW-export",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1390,
+   "naam": "Woord aan Groep Van Haga",
+   "bovengebied": [
+    3,
+    460
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1391,
+   "naam": "Green Deal",
+   "bovengebied": [
+    3,
+    1
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1392,
+   "naam": "Arbeidsrecht",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1396,
+   "naam": "Betaalbaarheid",
+   "bovengebied": [
+    3,
+    4
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1398,
+   "naam": "Strafmaat",
+   "bovengebied": [
+    3,
+    233
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1399,
+   "naam": "Toelichting antwoord",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1401,
+   "naam": "Verbaal correctiegedrag",
+   "bovengebied": [
+    3,
+    20
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1402,
+   "naam": "Onbekendheid",
+   "bovengebied": [
+    3,
+    20
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1403,
+   "naam": "Antwoord uitgebleven",
+   "bovengebied": [
+    3,
+    20
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1405,
+   "naam": "Winstbelasting",
+   "bovengebied": [
+    3,
+    220
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1407,
+   "naam": "Interactie",
+   "bovengebied": [
+    3,
+    105
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1408,
+   "naam": "Toezeggingen",
+   "bovengebied": [
+    3,
+    175
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1409,
+   "naam": "Eén motie",
+   "bovengebied": [
+    3,
+    342
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1410,
+   "naam": "Krul, names CDA",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1411,
+   "naam": "Stoffendossiers",
+   "bovengebied": [
+    3,
+    39
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1412,
+   "naam": "Pulskorvergunningen",
+   "bovengebied": [
+    3,
+    62
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1413,
+   "naam": "Basisvaardigheden",
+   "bovengebied": [
+    3,
+    3
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1416,
+   "naam": "Woord aan GroenLinks",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1417,
+   "naam": "Eenprikstrategie",
+   "bovengebied": [
+    3,
+    30
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1418,
+   "naam": "Coronabeheersing",
+   "bovengebied": [
+    3,
+    14
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1419,
+   "naam": "Interrupties",
+   "bovengebied": [
+    3,
+    19
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1421,
+   "naam": "Interruptieruimte",
+   "bovengebied": [
+    3,
+    130
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1422,
+   "naam": "Verpleeghuisplekken",
+   "bovengebied": [
+    3,
+    4
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1424,
+   "naam": "Onderling debat",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1425,
+   "naam": "Toeslagenkinderen",
+   "bovengebied": [
+    3,
+    448
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1426,
+   "naam": "Recidivepreventie",
+   "bovengebied": [
+    3,
+    233
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1427,
+   "naam": "Weigering",
+   "bovengebied": [
+    3,
+    20
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1430,
+   "naam": "Even een beetje",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1432,
+   "naam": "Medebewind",
+   "bovengebied": [
+    3,
+    24
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1433,
+   "naam": "Regeervorming",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1434,
+   "naam": "Toezeggingen vragen",
+   "bovengebied": [
+    3,
+    26
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1435,
+   "naam": "Besluiten",
+   "bovengebied": [
+    3,
+    473
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1436,
+   "naam": "Luchtvaartkrimp",
+   "bovengebied": [
+    3,
+    108
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1437,
+   "naam": "Moties indienen",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1438,
+   "naam": "Vrijstellingen",
+   "bovengebied": [
+    3,
+    3
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1442,
+   "naam": "Woord aan JA21",
+   "bovengebied": [
+    3,
+    392
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1444,
+   "naam": "Internationale politiesamenwerking",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1446,
+   "naam": "Gasbelasting",
+   "bovengebied": [
+    3,
+    1
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1447,
+   "naam": "Doelhaalbaarheid",
+   "bovengebied": [
+    3,
+    1
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1448,
+   "naam": "Waterstof",
+   "bovengebied": [
+    3,
+    83
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1449,
+   "naam": "Meldplichten",
+   "bovengebied": [
+    3,
+    100
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1450,
+   "naam": "Overheidsict",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1451,
+   "naam": "Vergunningverlening",
+   "bovengebied": [
+    3,
+    116
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1455,
+   "naam": "Europees herstel",
+   "bovengebied": [
+    3,
+    23
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1457,
+   "naam": "Arbeidsmarkt",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1459,
+   "naam": "Sociale zekerheid",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1460,
+   "naam": "Termijnafspraken",
+   "bovengebied": [
+    3,
+    276
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1464,
+   "naam": "Voortgang",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1466,
+   "naam": "Kritische controle",
+   "bovengebied": [
+    3,
+    43
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1467,
+   "naam": "Stelselwijzigingen",
+   "bovengebied": [
+    3,
+    43
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1469,
+   "naam": "Termijnbeheersing",
+   "bovengebied": [
+    3,
+    65
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1470,
+   "naam": "Termijnbeheersing",
+   "bovengebied": [
+    3,
+    31
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1473,
+   "naam": "Luchtruimveiligheid",
+   "bovengebied": [
+    3,
+    121
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1474,
+   "naam": "Q-koortscompensatie",
+   "bovengebied": [
+    3,
+    79
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1478,
+   "naam": "Woord aan DENK",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1479,
+   "naam": "NAVO-weerbaarheid",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1480,
+   "naam": "Ladder voor duurzame verstedelijking",
+   "bovengebied": [
+    3,
+    7
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1481,
+   "naam": "Transitiefinanciering",
+   "bovengebied": [
+    3,
+    5
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1482,
+   "naam": "Zero-emissiezones",
+   "bovengebied": [
+    3,
+    1
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1483,
+   "naam": "Terreurbestrijding",
+   "bovengebied": [
+    3,
+    21
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1485,
+   "naam": "Spreekbeurtrondes",
+   "bovengebied": [
+    3,
+    6
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1486,
+   "naam": "Afrikastrategie",
+   "bovengebied": [
+    3,
+    428
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1487,
+   "naam": "Systeemrivaliteit",
+   "bovengebied": [
+    3,
+    195
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1488,
+   "naam": "Defensie-investeringen",
+   "bovengebied": [
+    3,
+    11
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1489,
+   "naam": "Bedrijfsfinanciering",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1491,
+   "naam": "Kinderen",
+   "bovengebied": [
+    3,
+    29
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1493,
+   "naam": "Begroting",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1494,
+   "naam": "Overheidsfouten",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1495,
+   "naam": "Fiscale politiek",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1496,
+   "naam": "Coalitieonderhandelingen",
+   "bovengebied": [
+    3,
+    43
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1497,
+   "naam": "Reserves",
+   "bovengebied": [
+    3,
+    218
+   ]
+  },
+  {
+   "niveau": 4,
+   "id": 1499,
+   "naam": "Parlementaire controle",
+   "bovengebied": [
+    3,
+    null
+   ]
+  },
+  {
+   "niveau": 5,
+   "id": 0,
+   "naam": "Aanhouden",
+   "bovengebied": [
+    0,
+    0
+   ]
+  },
+  {
+   "niveau": 5,
+   "id": 1,
+   "naam": "Oordeel kamer",
+   "bovengebied": [
+    0,
+    0
+   ]
+  },
+  {
+   "niveau": 5,
+   "id": 2,
+   "naam": "Ontraden",
+   "bovengebied": [
+    0,
+    0
+   ]
+  },
+  {
+   "niveau": 5,
+   "id": 3,
+   "naam": "Bedanken",
+   "bovengebied": [
+    0,
+    0
+   ]
+  },
+  {
+   "niveau": 5,
+   "id": 4,
+   "naam": "Eerste",
+   "bovengebied": [
+    0,
+    0
+   ]
+  },
+  {
+   "niveau": 5,
+   "id": 5,
+   "naam": "Eerste (deel 2)",
+   "bovengebied": [
+    0,
+    0
+   ]
+  },
+  {
+   "niveau": 5,
+   "id": 6,
+   "naam": "Tweede",
+   "bovengebied": [
+    0,
+    0
+   ]
+  },
+  {
+   "niveau": 5,
+   "id": 7,
+   "naam": "Derde",
+   "bovengebied": [
+    0,
+    0
+   ]
+  },
+  {
+   "niveau": 5,
+   "id": 8,
+   "naam": "Laatste",
+   "bovengebied": [
+    0,
+    0
+   ]
+  },
+  {
+   "niveau": 5,
+   "id": 9,
+   "naam": "Minister",
+   "bovengebied": [
+    0,
+    0
+   ]
+  },
+  {
+   "niveau": 5,
+   "id": 10,
+   "naam": "Staatssecretaris",
+   "bovengebied": [
+    0,
+    0
+   ]
+  },
+  {
+   "niveau": 5,
+   "id": 11,
+   "naam": "Voorzitter",
+   "bovengebied": [
+    0,
+    0
+   ]
+  },
+  {
+   "niveau": 5,
+   "id": 12,
+   "naam": "Vierde",
+   "bovengebied": [
+    1,
+    45
+   ]
+  },
+  {
+   "niveau": 5,
+   "id": 13,
+   "naam": "Twee",
+   "bovengebied": [
+    0,
+    0
+   ]
+  },
+  {
+   "niveau": 5,
+   "id": 14,
+   "naam": "Twee (deel 2)",
+   "bovengebied": [
+    2,
+    116
+   ]
+  },
+  {
+   "niveau": 5,
+   "id": 15,
+   "naam": "Stuk nr",
+   "bovengebied": [
+    1,
+    45
+   ]
+  },
+  {
+   "niveau": 5,
+   "id": 16,
+   "naam": "één motie",
+   "bovengebied": [
+    0,
+    0
+   ]
+  },
+  {
+   "niveau": 5,
+   "id": 17,
+   "naam": "Koninkrijksgeschillen",
+   "bovengebied": null
+  },
+  {
+   "niveau": 5,
+   "id": 18,
+   "naam": "Geneesmiddelen",
+   "bovengebied": null
+  },
+  {
+   "niveau": 5,
+   "id": 19,
+   "naam": "Aan de voorzitter",
+   "bovengebied": [
+    0,
+    10
+   ]
+  },
+  {
+   "niveau": 5,
+   "id": 20,
+   "naam": "Collega's aanspreken",
+   "bovengebied": [
+    0,
+    22
+   ]
+  },
+  {
+   "niveau": 5,
+   "id": 21,
+   "naam": "ISIS",
+   "bovengebied": [
+    0,
+    12
+   ]
+  },
+  {
+   "niveau": 5,
+   "id": 22,
+   "naam": "Scholen",
+   "bovengebied": [
+    0,
+    3
+   ]
+  },
+  {
+   "niveau": 5,
+   "id": 23,
+   "naam": "Internationaal recht",
+   "bovengebied": [
+    3,
+    13
+   ]
+  },
+  {
+   "niveau": 5,
+   "id": 24,
+   "naam": "Omwonenden",
+   "bovengebied": [
+    0,
+    18
+   ]
+  }
+ ]
+}
