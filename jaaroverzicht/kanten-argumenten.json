@@ -14,8 +14,8 @@
    "naam": "Abortus",
    "minimum_argumenten": 3,
    "argumenten": {
-    "voor": 34,
-    "tegen": 64,
+    "voor": 30,
+    "tegen": 66,
     "onduidelijk": 9
    },
    "partijen": [
@@ -36,20 +36,20 @@
      "zetels": 3
     },
     {
+     "partij": "FVD",
+     "voor": 0,
+     "tegen": 10,
+     "onduidelijk": 0,
+     "kant": "tegen",
+     "zetels": 7
+    },
+    {
      "partij": "PVV",
      "voor": 0,
      "tegen": 10,
      "onduidelijk": 0,
      "kant": "tegen",
      "zetels": 19
-    },
-    {
-     "partij": "FVD",
-     "voor": 0,
-     "tegen": 9,
-     "onduidelijk": 0,
-     "kant": "tegen",
-     "zetels": 7
     },
     {
      "partij": "Lid Keijzer",
@@ -69,7 +69,7 @@
     },
     {
      "partij": "PRO",
-     "voor": 11,
+     "voor": 9,
      "tegen": 0,
      "onduidelijk": 0,
      "kant": "voor",
@@ -514,141 +514,133 @@
    "naam": "Stikstof",
    "minimum_argumenten": 10,
    "argumenten": {
-    "voor": 587,
-    "tegen": 1306,
-    "onduidelijk": 40
+    "voor": 464,
+    "tegen": 965,
+    "onduidelijk": 33
    },
    "partijen": [
     {
-     "partij": "DENK",
-     "voor": 5,
-     "tegen": 6,
-     "onduidelijk": 0,
-     "kant": "beide",
-     "zetels": 3
-    },
-    {
-     "partij": "CDA",
-     "voor": 32,
-     "tegen": 59,
-     "onduidelijk": 0,
-     "kant": "beide",
-     "zetels": 18
-    },
-    {
      "partij": "PVV",
      "voor": 0,
-     "tegen": 54,
+     "tegen": 50,
      "onduidelijk": 0,
      "kant": "tegen",
      "zetels": 19
     },
     {
-     "partij": "Groep Markuszower",
-     "voor": 0,
-     "tegen": 53,
-     "onduidelijk": 0,
-     "kant": "tegen",
-     "zetels": 5
-    },
-    {
-     "partij": "FVD",
-     "voor": 0,
-     "tegen": 41,
-     "onduidelijk": 0,
-     "kant": "tegen",
-     "zetels": 7
-    },
-    {
-     "partij": "Lid Keijzer",
-     "voor": 2,
-     "tegen": 98,
-     "onduidelijk": 1,
-     "kant": "tegen",
-     "zetels": 3
-    },
-    {
-     "partij": "BBB",
-     "voor": 7,
-     "tegen": 255,
-     "onduidelijk": 2,
-     "kant": "tegen",
-     "zetels": 3
-    },
-    {
-     "partij": "SGP",
-     "voor": 4,
-     "tegen": 197,
-     "onduidelijk": 5,
-     "kant": "tegen",
-     "zetels": 3
-    },
-    {
      "partij": "JA21",
-     "voor": 4,
-     "tegen": 50,
+     "voor": 0,
+     "tegen": 37,
      "onduidelijk": 0,
      "kant": "tegen",
      "zetels": 9
     },
     {
-     "partij": "ChristenUnie",
-     "voor": 16,
-     "tegen": 170,
-     "onduidelijk": 14,
+     "partij": "Groep Markuszower",
+     "voor": 0,
+     "tegen": 36,
+     "onduidelijk": 0,
      "kant": "tegen",
-     "zetels": 3
+     "zetels": 5
     },
     {
-     "partij": "SP",
-     "voor": 4,
-     "tegen": 24,
+     "partij": "BBB",
+     "voor": 0,
+     "tegen": 182,
      "onduidelijk": 1,
      "kant": "tegen",
      "zetels": 3
     },
     {
-     "partij": "Volt",
-     "voor": 2,
-     "tegen": 8,
-     "onduidelijk": 0,
+     "partij": "FVD",
+     "voor": 0,
+     "tegen": 31,
+     "onduidelijk": 1,
      "kant": "tegen",
-     "zetels": 1
+     "zetels": 7
+    },
+    {
+     "partij": "SGP",
+     "voor": 3,
+     "tegen": 162,
+     "onduidelijk": 1,
+     "kant": "tegen",
+     "zetels": 3
+    },
+    {
+     "partij": "Lid Keijzer",
+     "voor": 3,
+     "tegen": 77,
+     "onduidelijk": 3,
+     "kant": "tegen",
+     "zetels": 3
+    },
+    {
+     "partij": "ChristenUnie",
+     "voor": 16,
+     "tegen": 127,
+     "onduidelijk": 8,
+     "kant": "tegen",
+     "zetels": 3
     },
     {
      "partij": "VVD",
-     "voor": 31,
-     "tegen": 91,
+     "voor": 19,
+     "tegen": 75,
      "onduidelijk": 1,
      "kant": "tegen",
      "zetels": 22
     },
     {
+     "partij": "CDA",
+     "voor": 20,
+     "tegen": 63,
+     "onduidelijk": 0,
+     "kant": "tegen",
+     "zetels": 18
+    },
+    {
+     "partij": "Volt",
+     "voor": 10,
+     "tegen": 0,
+     "onduidelijk": 1,
+     "kant": "voor",
+     "zetels": 1
+    },
+    {
+     "partij": "PvdD",
+     "voor": 51,
+     "tegen": 7,
+     "onduidelijk": 3,
+     "kant": "voor",
+     "zetels": 3
+    },
+    {
      "partij": "D66",
-     "voor": 78,
-     "tegen": 21,
+     "voor": 58,
+     "tegen": 14,
      "onduidelijk": 1,
      "kant": "voor",
      "zetels": 26
     },
     {
      "partij": "PRO",
-     "voor": 160,
-     "tegen": 59,
-     "onduidelijk": 12,
+     "voor": 120,
+     "tegen": 31,
+     "onduidelijk": 10,
      "kant": "voor",
      "zetels": 20
     },
     {
-     "partij": "PvdD",
-     "voor": 60,
-     "tegen": 26,
+     "partij": "SP",
+     "voor": 16,
+     "tegen": 7,
      "onduidelijk": 0,
      "kant": "voor",
      "zetels": 3
     }
    ],
-   "zetels_zonder": 2
+   "zetels_zonder": 5
   }
  ]
 }
