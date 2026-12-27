@@ -14,40 +14,56 @@
    "naam": "Abortus",
    "minimum_argumenten": 3,
    "argumenten": {
-    "voor": 30,
-    "tegen": 66,
-    "onduidelijk": 9
+    "voor": 72,
+    "tegen": 202,
+    "onduidelijk": 28
    },
    "partijen": [
     {
-     "partij": "SGP",
-     "voor": 0,
-     "tegen": 18,
-     "onduidelijk": 0,
-     "kant": "tegen",
+     "partij": "BBB",
+     "voor": 1,
+     "tegen": 0,
+     "onduidelijk": 2,
+     "kant": "beide",
      "zetels": 3
     },
     {
-     "partij": "ChristenUnie",
-     "voor": 0,
-     "tegen": 10,
-     "onduidelijk": 0,
-     "kant": "tegen",
-     "zetels": 3
+     "partij": "CDA",
+     "voor": 1,
+     "tegen": 7,
+     "onduidelijk": 3,
+     "kant": "beide",
+     "zetels": 18
     },
     {
      "partij": "FVD",
      "voor": 0,
-     "tegen": 10,
+     "tegen": 29,
      "onduidelijk": 0,
      "kant": "tegen",
      "zetels": 7
     },
     {
+     "partij": "ChristenUnie",
+     "voor": 0,
+     "tegen": 51,
+     "onduidelijk": 2,
+     "kant": "tegen",
+     "zetels": 3
+    },
+    {
+     "partij": "SGP",
+     "voor": 0,
+     "tegen": 61,
+     "onduidelijk": 4,
+     "kant": "tegen",
+     "zetels": 3
+    },
+    {
      "partij": "PVV",
      "voor": 0,
-     "tegen": 10,
-     "onduidelijk": 0,
+     "tegen": 21,
+     "onduidelijk": 2,
      "kant": "tegen",
      "zetels": 19
     },
@@ -55,36 +71,52 @@
      "partij": "Lid Keijzer",
      "voor": 0,
      "tegen": 4,
-     "onduidelijk": 0,
+     "onduidelijk": 1,
      "kant": "tegen",
      "zetels": 3
     },
     {
-     "partij": "CDA",
-     "voor": 0,
-     "tegen": 3,
-     "onduidelijk": 1,
+     "partij": "Groep Markuszower",
+     "voor": 1,
+     "tegen": 4,
+     "onduidelijk": 0,
      "kant": "tegen",
-     "zetels": 18
+     "zetels": 5
     },
     {
      "partij": "PRO",
-     "voor": 9,
+     "voor": 20,
      "tegen": 0,
      "onduidelijk": 0,
      "kant": "voor",
      "zetels": 20
     },
     {
-     "partij": "D66",
+     "partij": "VVD",
      "voor": 4,
      "tegen": 0,
      "onduidelijk": 0,
      "kant": "voor",
+     "zetels": 22
+    },
+    {
+     "partij": "SP",
+     "voor": 3,
+     "tegen": 0,
+     "onduidelijk": 0,
+     "kant": "voor",
+     "zetels": 3
+    },
+    {
+     "partij": "D66",
+     "voor": 13,
+     "tegen": 1,
+     "onduidelijk": 2,
+     "kant": "voor",
      "zetels": 26
     }
    ],
-   "zetels_zonder": 51
+   "zetels_zonder": 18
   },
   {
    "slug": "asiel",
